@@ -16,7 +16,7 @@ Trong các mô hình Ngôn ngữ–Thị giác cỡ nhỏ, ảnh đầu vào th�
 
 Các giải pháp giải mã tương phản ở không gian đầu ra giúp giảm đáng kể hiện tượng trả lời rào đón dài dòng và hạn chế phần nào sự phụ thuộc vào tiền nghiệm ngôn ngữ. Tuy vậy, khi bằng chứng thị giác đầu vào đã mất nét dưới ngưỡng phân giải, bộ giải mã ngôn ngữ không có đủ tín hiệu để phân biệt các ký tự nhỏ, dẫn tới tình trạng tự suy đoán theo xác suất ngôn ngữ. Ngược lại, nếu dùng các bộ phát hiện cạnh màu sắc thuần túy để phóng đại tự động, hệ thống lại dễ bị thu hút bởi các vùng kết cấu dày đặc nhưng không mang thông tin trả lời.
 
-Để giải quyết đồng thời hai rào cản trên mà không cần huấn luyện lại mô hình hay sử dụng bộ nhận diện chữ bên ngoài, em đề xuất phương pháp **FRSA-PBCF** với ba đóng góp chính:
+Để giải quyết đồng thời hai rào cản trên mà không cần huấn luyện lại mô hình hay sử dụng bộ nhận diện chữ bên ngoài, em đề xuất phương pháp **FRSA-PBCF** — viết tắt của *Fisher–Rao Spherical Amplitude and Poisson–Bregman Chromatic Foveation*, tức khuếch đại biên độ cầu theo hình học Fisher–Rao kết hợp định vị hố trung tâm Poisson–Bregman. Tên gọi này phản ánh khung hợp nhất ban đầu giữa hai nhánh định vị quang học–từ vựng và giải mã trắc địa; qua phân tích cắt bỏ thực nghiệm, phiên bản hoàn thiện tinh giản nhánh cạnh màu nhiễu để giữ lại cấu hình thuần túy với ba đóng góp chính:
 1. **Định vị từ vựng Lớp-0 chuẩn hóa Bregman kết hợp loại bỏ nhiễu quang học phi ngữ nghĩa**: Chứng minh qua thực nghiệm cắt bỏ rằng việc chỉ giữ ánh xạ căn chỉnh giữa đặc trưng các ô ảnh và vector nhúng câu hỏi đã lọc nền chỉ dẫn tại Lớp-0 giúp tập trung chính xác vào vùng văn bản mục tiêu, tránh phân tâm vào kết cấu nền.
 2. **Tuyển chọn vùng con tối ưu theo phân kỳ Poisson–Bregman và cắt đa ô qua cổng Nyquist**: Sử dụng bảng tổng tích hai chiều để tìm vùng chữ nhật cực đại hóa mức độ cô đọng thông tin trong giới hạn diện tích hợp lệ, sau đó cắt đa ô khớp tỷ lệ khung hình trên ảnh gốc không làm mờ chỉ khi độ phóng đại thực tế vượt trội lưới ảnh toàn cục.
 3. **Kết hợp liền mạch với giải mã tương phản trắc địa Fisher–Rao**: Bảo toàn biểu diễn ảnh toàn cục, đặt đặc trưng vùng phóng đại sát vị trí đặt câu hỏi và đối chiếu với luồng tham chiếu trung bình phẳng có cùng độ dài chuỗi nhằm triệt tiêu ảo giác ngôn ngữ.
@@ -66,7 +66,12 @@ $$c_q(u) = \max_{k \in \{1,\dots,K\}} \langle \hat{v}_u, \hat{e}_k \rangle, \qqu
 Cuối cùng, hàm Softmax chuyển đổi điểm $z_q$ thành phân phối xác suất không gian hai chiều:
 $$P_{\text{lex}}(u) = \frac{\exp(z_q(u))}{\sum_{w \in \Omega} \exp(z_q(w))} \in [0, 1]^{H_g \times W_g}$$
 
-Trong các hệ thống định vị trực quan truyền thống, bản đồ từ vựng thường được nhân ghép thêm với một phân phối độ nổi cạnh màu quang học $P_{\text{opt}}(u) \in [0, 1]^{H_g \times W_g}$ trích xuất từ tensor cấu trúc màu bậc hai trên ảnh RGB gốc (tạo thành bản đồ tổng hợp tỷ lệ với $P_{\text{opt}}(u) \cdot P_{\text{lex}}(u)$). Tuy nhiên, các vật thể nền phi ngữ nghĩa như tường gạch, song sắt cửa hay tán lá thường mang mật độ góc giao cạnh cao nên đạt giá trị $P_{\text{opt}}$ rất lớn, kéo lệch tâm chú ý ra khỏi chữ mục tiêu. Do đó, FRSA-PBCF **loại bỏ hoàn toàn nhánh $P_{\text{opt}}$** và giữ thuần túy phân phối từ vựng $P_{\text{lex}}$ làm cơ sở chọn vùng (được kiểm chứng chi tiết ở Mục 4.3).
+Trong các hệ thống định vị trực quan truyền thống, bản đồ từ vựng thường được nhân ghép thêm với một phân phối độ nổi cạnh màu quang học $P_{\text{opt}}(u) \in [0, 1]^{H_g \times W_g}$ trích xuất từ tensor cấu trúc màu bậc hai trên ảnh RGB gốc, tạo thành bản đồ tổng hợp tỷ lệ với $P_{\text{opt}}(u) \cdot P_{\text{lex}}(u)$. Tuy nhiên, các vật thể nền phi ngữ nghĩa như tường gạch, song sắt cửa hay tán lá thường mang mật độ góc giao cạnh cao nên đạt giá trị $P_{\text{opt}}$ rất lớn, kéo lệch tâm chú ý ra khỏi chữ mục tiêu. Do đó, FRSA-PBCF **loại bỏ hoàn toàn nhánh $P_{\text{opt}}$** và giữ thuần túy phân phối từ vựng $P_{\text{lex}}$ làm cơ sở chọn vùng, hiệu quả này sẽ được kiểm chứng định lượng ở Mục 4.3.
+
+Hình 2 mô phỏng trực quan cơ chế vận hành của Mục 3.1 và Mục 3.2 trên một cảnh quán cà phê ban đêm: sau khi trừ trung bình câu lệnh nền để thu truy vấn sạch $E_Q$, phép tâm hóa Bregman đẩy các ô tường gạch về hướng trực giao và làm nổi bật góc nhọn hướng tới dải chữ địa chỉ mục tiêu, giúp bản đồ từ vựng Lớp-0 $P_{\text{lex}}$ khóa đúng vùng chữ thay vì phân tán vào đèn trang trí và tường gạch như độ nổi quang học $P_{\text{opt}}$.
+
+![Mô phỏng trực quan định vị từ vựng Lớp-0 và tâm hóa Bregman](figures/frsa_pbcf/fig2_lexical_alignment_sim.png)
+*Hình 2: Mô phỏng hoạt động Mục 3.1–3.2: (a) tách lưới đặc trưng không gian và lọc nền câu lệnh chỉ dẫn; (b) phép tâm hóa Bregman khử vector nền chung để căn chỉnh góc hướng tới ô chữ mục tiêu; (c) đối chiếu bản đồ độ nổi quang học bị nhiễu đèn/tường gạch với phân phối từ vựng Lớp-0 khóa trúng dòng địa chỉ cần đọc.*
 
 ### 3.3. Tuyển chọn Vùng con Tối ưu theo Phân kỳ Poisson–Bregman
 
@@ -89,10 +94,10 @@ $$s_{\text{ô}} = \min\!\left(\max\!\left(\frac{\Delta_x}{g_x^*},\; \frac{\Delta
 
 Trước khi mã hóa các ô cắt, hệ thống kiểm tra **Cổng Siêu phân giải Nyquist** bằng cách so sánh mật độ lấy mẫu của vùng cắt $M_{\text{crop}}$ so với lưới ảnh toàn cục $M_{\text{glob}}$:
 $$M_{\text{crop}} = \min\!\left(\frac{S_{\text{chuẩn}}\, g_x^*}{S_x},\; \frac{S_{\text{chuẩn}}\, g_y^*}{S_y}\right), \qquad M_{\text{glob}} = \min\!\left(\frac{S_{\text{chuẩn}}\, g_{x,\text{toàn}}}{W},\; \frac{S_{\text{chuẩn}}\, g_{y,\text{toàn}}}{H}\right)$$
-trong đó $S_{\text{chuẩn}}$ là kích thước đầu vào tiêu chuẩn của mỗi ô trong bộ mã hóa thị giác. Chỉ khi $M_{\text{crop}} > M_{\text{glob}}$, các ô ảnh RGB gốc mới được cắt sạch (không làm mờ nhân tạo, không phản chiếu biên), nội suy song bậc ba về kích thước $S_{\text{chuẩn}} \times S_{\text{chuẩn}}$ và mã hóa thành đặc trưng phóng đại $V_c \in \mathbb{R}^{(g_x^* g_y^* p^2) \times D}$. Đặc trưng $V_c$ được nối **ngay sau** đặc trưng toàn cục để tạo thành chuỗi thị giác hiệu dụng $V^* = [V_g;\, V_c] \in \mathbb{R}^{L^* \times D}$ có độ dài $L^* = L_g + g_x^* g_y^* p^2$ token (nếu không cắt, $V^* = V_g$ và $L^* = L_g$). Cách đặt $V_c$ ở cuối chuỗi thị giác giúp các token chữ phóng đại nằm ngay sát câu hỏi trong cửa sổ suy giảm khoảng cách của mã hóa vị trí quay (RoPE), giúp bộ giải mã ngôn ngữ truy xuất trực tiếp chi tiết chữ vừa cắt. Hình 2 minh họa không gian tối ưu hóa $J_{\text{Pois}}$ và hiệu quả trực quan của phép cắt đa ô khớp tỷ lệ.
+trong đó $S_{\text{chuẩn}}$ là kích thước đầu vào tiêu chuẩn của mỗi ô trong bộ mã hóa thị giác. Chỉ khi $M_{\text{crop}} > M_{\text{glob}}$, các ô ảnh RGB gốc mới được cắt sạch không làm mờ nhân tạo và không phản chiếu biên, nội suy song bậc ba về kích thước $S_{\text{chuẩn}} \times S_{\text{chuẩn}}$ và mã hóa thành đặc trưng phóng đại $V_c \in \mathbb{R}^{(g_x^* g_y^* p^2) \times D}$. Đặc trưng $V_c$ được nối **ngay sau** đặc trưng toàn cục để tạo thành chuỗi thị giác hiệu dụng $V^* = [V_g;\, V_c] \in \mathbb{R}^{L^* \times D}$ có độ dài $L^* = L_g + g_x^* g_y^* p^2$ token; nếu không kích hoạt cắt ảnh thì $V^* = V_g$ và $L^* = L_g$. Cách đặt $V_c$ ở cuối chuỗi thị giác giúp các token chữ phóng đại nằm ngay sát câu hỏi trong cửa sổ suy giảm khoảng cách của mã hóa vị trí quay RoPE, giúp bộ giải mã ngôn ngữ truy xuất trực tiếp chi tiết chữ vừa cắt. Hình 3 mô phỏng trực quan không gian tìm kiếm phân kỳ $J_{\text{Pois}}$ cùng tác động thực tế của phép cắt đa ô khớp tỷ lệ khung hình trên biển hiệu ngang.
 
-![Cơ chế chọn vùng Poisson-Bregman và cắt đa ô khớp tỷ lệ](figures/frsa_pbcf/fig2_foveation_mechanics.png)
-*Hình 2: (a) Đường đồng mức hàm mục tiêu phân kỳ Poisson–Bregman và vùng ứng viên hợp lệ; (b) Đối chiếu trực tiếp trên biển hiệu ngang thực tế: cắt vuông một ô lãng phí diện tích nền, trong khi cắt 3 ô liên tiếp giữ nguyên tỷ lệ và độ sắc nét của dấu tiếng Việt.*
+![Mô phỏng chọn vùng Poisson-Bregman và cắt đa ô khớp tỷ lệ](figures/frsa_pbcf/fig3_foveation_mechanics.png)
+*Hình 3: Mô phỏng hoạt động Mục 3.3–3.4: (a) đường đồng mức hàm mục tiêu phân kỳ Poisson–Bregman cùng hai vùng bị loại bỏ và điểm tối ưu $R^*$; (b) đối chiếu trực tiếp trên biển hiệu ngang thực tế: cắt vuông một ô lãng phí hơn 80% diện tích vào nền, trong khi chia 3 ô liên tiếp giữ nguyên tỷ lệ và độ sắc nét của dấu tiếng Việt.*
 
 ### 3.5. Giải mã Tương phản Hai luồng theo Hình học Thông tin
 
@@ -106,6 +111,11 @@ Từ $BC_t$, hệ số khuếch đại tương phản trắc địa $\alpha_t$ v
 $$\alpha_t = \lambda \sqrt{1 - BC_t^2} + \lambda \cdot \mathbb{I}(t = 1) \cdot BC_t, \qquad \beta_t = \beta \cdot BC_t$$
 trong đó $\lambda > 0$ là hệ số cường độ tương phản cơ sở, $\beta \in (0, 1)$ là hệ số sàn tin cậy, và $\mathbb{I}(t = 1)$ bằng $1$ tại bước sinh đầu tiên và $0$ ở các bước sau. Tại bước $t = 1$, nếu phân phối có ảnh $p_1^+$ gần trùng với phân phối mù ảnh $p_1^0$ ($BC_1 \to 1$), từ sắp sinh ra không phụ thuộc vào bằng chứng thị giác mà mang tính rào đón chung chung; khi đó số hạng $\lambda\,BC_1$ chủ động đẩy mạnh phép trừ để triệt tiêu ngay phần mở đầu thừa. Ngược lại, khi sinh các thực thể văn bản bám sát ảnh ($BC_t$ nhỏ), thành phần $\lambda\sqrt{1 - BC_t^2}$ tăng cường lực khuếch đại bằng chứng thị giác. Cuối cùng, chỉ các từ vượt ngưỡng tin cậy $\mathcal{C}_t = \{w \in \mathcal{V} \mid p_t^+(w) \ge \beta_t \max_{w'} p_t^+(w')\}$ mới được giữ lại để chọn từ tiếp theo:
 $$w_t^* = \arg\max_{w \in \mathcal{C}_t} \Big( z_t^+(w) + \alpha_t \big(z_t^+(w) - z_t^0(w)\big) \Big)$$
+
+Hình 4 mô phỏng trực quan diễn biến phân phối xác suất của cơ chế này qua hai giai đoạn: tại bước mở đầu $t = 1$, hai luồng cùng gán xác suất cao cho các cụm từ rào đón nên hệ số $BC_1$ lớn, kích hoạt lực đối chiếu đẩy các từ rào đón xuống thấp để con số đáp án thật trồi lên đỉnh; từ bước $t \ge 2$ trở đi, giải mã tương phản khóa chặt các từ thực thể bám sát ảnh đồng thời ngưỡng sàn $\beta_t \max p_t^+$ loại bỏ hoàn toàn phần đuôi xác suất nhiễu.
+
+![Mô phỏng cơ chế giải mã tương phản hình học Fisher-Rao](figures/frsa_pbcf/fig4_contrastive_decoding_sim.png)
+*Hình 4: Mô phỏng hoạt động Mục 3.5: (a) tại bước $t=1$, hệ số trùng lặp $BC_1$ cao triệt tiêu nhóm từ mở đầu rào đón để ưu tiên bằng chứng thị giác; (b) từ bước $t \ge 2$, quá trình giải mã khóa chặt chữ thực thể đúng trên ảnh và loại bỏ phần đuôi nhiễu dưới ngưỡng sàn $\beta_t \max p_t^+$.*
 
 ### 3.6. Thuật toán Tổng quát
 
@@ -154,13 +164,18 @@ $$
 | Chiều cao hộp đáp án gốc (Phân vị 10% / Trung vị / Phân vị 75%) | 21 / 53 / 99 pixel |
 | Số vùng đáp án cao dưới 16 px / dưới 12 px khi thu phóng về lưới 448 × 448 | **335 (27.4%) / 168 (13.7%)** |
 
+Để minh họa trực quan đặc thù đa dạng của tập dữ liệu này, Hình 5 giới thiệu sáu mẫu ảnh tiêu biểu rút từ 400 ảnh đã kiểm chứng kèm hộp chữ mục tiêu, câu hỏi tiếng Việt tương ứng, đáp án chuẩn và mức độ thu hẹp kích thước chữ khi đưa vào lưới chuẩn hóa.
+
+![Mẫu ảnh tiêu biểu từ tập 400 ảnh ViTextVQA đã kiểm chứng](figures/frsa_pbcf/fig5_dataset_samples.png)
+*Hình 5: Sáu mẫu ảnh đại diện trong tập 400 ảnh kiểm chứng, minh họa các thách thức phổ biến gồm chữ nhỏ ban đêm, nhiều bảng giá cạnh tranh, ảnh ghép đa khung có dấu thanh, dải số điện thoại mảnh dài, biển hiệu ánh sáng phức tạp và bảng thực đơn nén nhỏ.*
+
 **Cấu hình thực nghiệm**: Em triển khai FRSA-PBCF trên mô hình nền đóng băng Vintern-1B-v3_5 (gồm bộ mã hóa thị giác InternViT-300M với kích thước ô chuẩn $S_{\text{chuẩn}} = 448$ pixel, $p = 16$, và bộ giải mã ngôn ngữ Qwen2.5-0.5B-Instruct gồm 24 tầng, $D = 896$). Các siêu tham số cố định xuyên suốt toàn bộ thử nghiệm gồm: $\lambda = 0.50$, $\beta = 0.05$, $\varepsilon_k = 10^{-6}$, $\tau_v = 10^{-6}$, lề đệm 15%, tối đa 3 ô cắt và ngưỡng cạnh tối thiểu 112 pixel. Quá trình đánh giá chạy hoàn toàn trên GPU NVIDIA L4 với độ dài sinh tối đa $T = 64$ token.
 
 **Chỉ số đánh giá**: Chất lượng suy luận được đo bằng năm thước đo tiêu chuẩn trên tập đáp án đã kiểm chứng: **Token F1**, **Substring Match** (tỷ lệ dự đoán bao hàm đúng chuỗi đáp án chuẩn), **Composite** (trung bình cộng của Token F1 và Substring Match), **Exact Match (EM)** và **ANLS** (độ tương đồng dựa trên khoảng cách chỉnh sửa chuẩn hóa), kèm theo độ trễ trung bình mỗi câu hỏi.
 
 ### 4.2. Kết quả Kiểm chuẩn Tổng thể
 
-Bảng 2 so sánh hiệu năng toàn diện của phương pháp đề xuất **FRSA-PBCF** với mô hình gốc chưa điều chỉnh và giải pháp chỉ áp dụng giải mã tương phản không phóng đại trên toàn bộ 1,222 câu hỏi:
+Bảng 2 và Hình 6a so sánh hiệu năng toàn diện của phương pháp đề xuất **FRSA-PBCF** với mô hình gốc chưa điều chỉnh và giải pháp chỉ áp dụng giải mã tương phản không phóng đại trên toàn bộ 1,222 câu hỏi:
 
 | Phương pháp | Token F1 (%) | Substring Match (%) | Composite (%) | Exact Match (%) | ANLS (%) | Độ trễ (s/câu) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -175,20 +190,23 @@ Trên hệ tham chiếu đáp án gốc chưa bổ sung biến thể, FRSA-PBCF 
 
 ### 4.3. Nghiên cứu Cắt bỏ Thành phần (Ablation Study)
 
-Để chứng minh đóng góp thực chất của từng mô-đun trong FRSA-PBCF, em thực hiện thử nghiệm cắt bỏ trên một tập con phân tầng gồm 100 câu hỏi đa dạng kích thước chữ. Tập này chia làm 30 câu hiệu chuẩn quan sát và 70 câu kiểm định giữ kín hoàn toàn: điểm **Composite** được đánh giá trên 70 câu giữ kín nhằm tránh thiên lệch chọn cấu hình, đồng thời **Token F1** được báo cáo bổ sung trên toàn bộ 100 câu để kiểm tra độ ổn định chung. Các biến thể bật hoặc tắt độc lập ba thành phần định vị gồm: nhánh độ nổi cạnh màu quang học ($P_{\text{opt}}$), nhánh căn chỉnh từ vựng Lớp-0 ($P_{\text{lex}}$), và bộ tuyển chọn vùng tối ưu Poisson–Bregman ($J_{\text{Pois}}$). Kết quả được trình bày trong Bảng 3 và Hình 3b:
+Để chứng minh đóng góp thực chất của từng mô-đun trong FRSA-PBCF, em thực hiện thử nghiệm cắt bỏ trên một tập con phân tầng gồm 100 câu hỏi đa dạng kích thước chữ. Tập này chia làm 30 câu hiệu chuẩn quan sát và 70 câu kiểm định giữ kín hoàn toàn: điểm **Composite** được đánh giá trên 70 câu giữ kín nhằm tránh thiên lệch chọn cấu hình, đồng thời **Token F1** được báo cáo bổ sung trên toàn bộ 100 câu để kiểm tra độ ổn định chung. Các biến thể bật hoặc tắt độc lập ba thành phần định vị gồm nhánh độ nổi cạnh màu quang học $P_{\text{opt}}$, nhánh căn chỉnh từ vựng Lớp-0 $P_{\text{lex}}$ và bộ tuyển chọn vùng tối ưu Poisson–Bregman $J_{\text{Pois}}$. Kết quả định lượng và quỹ đạo sụt giảm điểm số qua từng biến thể cắt bỏ được trình bày trong Bảng 3 và biểu đồ đường ở Hình 6b:
 
 | Biến thể Thực nghiệm | Độ nổi Quang học ($P_{\text{opt}}$) | Từ vựng Lớp-0 ($P_{\text{lex}}$) | Chọn vùng $J_{\text{Pois}}$ | Composite (70 câu độc lập) | Token F1 (100 câu phân tầng) | Phân tích Tác động |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| Không phóng đại (chỉ giải mã tương phản) | — | — | — | 37.19% | 44.17% | Ngưỡng tham chiếu chưa cắt ảnh |
-| Chỉ dùng độ nổi quang học + Chọn vùng tối ưu | Có | Không | Có | 34.50% | 43.73% | Tụt -2.69 pp dưới ngưỡng tham chiếu do cắt nhầm nền |
-| Bỏ bước chọn vùng tối ưu (lấy toàn bộ ảnh) | — | — | Không | 37.19% | 44.17% | Không khoanh được vùng nhỏ nên quay về toàn ảnh |
-| Kết hợp độ nổi quang học + Từ vựng + Chọn vùng | Có | Có | Có | 38.06% | 45.58% | Độ nổi quang học làm lệch tâm chú ý từ vựng |
-| **Chỉ Từ vựng + Chọn vùng tối ưu (FRSA-PBCF)** | **Không** | **Có** | **Có** | **40.92%** | **46.56%** | **Đạt hiệu năng cao nhất (+2.86 pp khi tắt quang học)** |
+| **FRSA-PBCF Đề xuất (Chỉ Từ vựng + Chọn vùng)** | **Không** | **Có** | **Có** | **40.92%** | **46.56%** | **Đạt hiệu năng cao nhất trên biểu đồ đường** |
+| Thêm độ nổi quang học + Từ vựng + Chọn vùng | Có | Có | Có | 38.06% | 45.58% | Độ nổi quang học làm lệch tâm chú ý từ vựng (-2.86 pp) |
+| Bỏ bước chọn vùng tối ưu (lấy toàn bộ ảnh) | — | — | Không | 37.19% | 44.17% | Không khoanh được vùng nhỏ nên quay về toàn ảnh (-3.73 pp) |
+| Không phóng đại (chỉ giải mã tương phản) | — | — | — | 37.19% | 44.17% | Mức tham chiếu khi không áp dụng cắt phóng đại (-3.73 pp) |
+| Bỏ Từ vựng Lớp-0 (chỉ dùng quang học + chọn vùng) | Có | Không | Có | 34.50% | 43.73% | Tụt sâu nhất dưới mức tham chiếu do cắt nhầm nền (-6.42 pp) |
 
-Kết quả cắt bỏ bác bỏ giả định trực giác rằng bộ lọc cạnh màu phi ngữ nghĩa luôn có lợi cho định vị văn bản. Khi thiếu dẫn hướng từ vựng, độ nổi quang học liên tục kéo khung cắt về phía tường gạch, khung cửa hay hoa văn trang trí khiến điểm số giảm sâu xuống 34.50%. Ngay cả khi kết hợp cả hai, thành phần quang học vẫn làm loãng bản đồ chú ý so với việc **loại bỏ hoàn toàn nhánh quang học và dùng thuần túy căn chỉnh từ vựng Lớp-0 cùng bộ chọn vùng Poisson–Bregman** (40.92% so với 38.06%).
+Biểu đồ đường ở Hình 6b cho thấy thứ tự tầm quan trọng rõ rệt giữa các thành phần so với cấu hình đầy đủ của FRSA-PBCF:
+1. **Thành phần quan trọng nhất là Từ vựng Lớp-0 $P_{\text{lex}}$**: Khi tắt nhánh căn chỉnh từ vựng và chỉ giữ lại độ nổi quang học cùng bộ chọn vùng, điểm Composite trên tập giữ kín lao dốc nghiêm trọng nhất từ 40.92% xuống chỉ còn 34.50% (tụt **-6.42 pp**, thấp hơn tới 2.69 pp so với không phóng đại), và Token F1 giảm xuống 43.73%. Điều này chứng minh căn chỉnh ngữ nghĩa Lớp-0 là bộ phận cốt lõi quyết định độ chính xác định vị văn bản mục tiêu.
+2. **Thành phần quan trọng thứ hai là Tuyển chọn vùng tối ưu $J_{\text{Pois}}$ và cắt phóng đại cục bộ**: Khi bỏ qua bước tối ưu vùng chọn hoặc vô hiệu hóa hoàn toàn cơ chế phóng đại, hệ thống buộc phải suy luận trên lưới toàn cảnh cố định, làm Composite giảm **-3.73 pp** xuống 37.19% và Token F1 còn 44.17%.
+3. **Thành phần gây nhiễu cần loại bỏ là Độ nổi quang học $P_{\text{opt}}$**: Trái với giả định trực giác thông thường, việc thêm bộ lọc cạnh màu phi ngữ nghĩa khiến Composite sụt giảm **-2.86 pp** xuống 38.06% và Token F1 giảm còn 45.58% do tâm chú ý bị kéo lệch sang tường gạch, song cửa hay họa tiết nền. Vì vậy, loại bỏ $P_{\text{opt}}$ để giữ thuần túy cặp thành phần $P_{\text{lex}}$ và $J_{\text{Pois}}$ giúp FRSA-PBCF đạt đỉnh 40.92% như thể hiện trên Hình 6b.
 
-![Hiệu năng tổng thể và nghiên cứu cắt bỏ thành phần](figures/frsa_pbcf/fig3_benchmark_and_ablation.png)
-*Hình 3: (a) Đối chiếu hiệu năng tổng thể giữa mô hình gốc, giải mã tương phản và FRSA-PBCF trên 400 ảnh kiểm chứng; (b) Kết quả nghiên cứu cắt bỏ thành phần cho thấy loại bỏ nhánh quang học phi ngữ nghĩa mang lại hiệu năng tối ưu.*
+![Hiệu năng tổng thể và biểu đồ đường nghiên cứu cắt bỏ thành phần](figures/frsa_pbcf/fig6_benchmark_and_ablation.png)
+*Hình 6: (a) Đối chiếu hiệu năng tổng thể giữa mô hình gốc, giải mã tương phản và FRSA-PBCF trên 400 ảnh kiểm chứng; (b) Biểu đồ đường nghiên cứu cắt bỏ thành phần minh họa độ sụt giảm điểm số từ cấu hình đầy đủ qua các biến thể, cho thấy Từ vựng Lớp-0 là thành phần quan trọng nhất (-6.42 pp khi bị loại bỏ).*
 
 ### 4.4. Phân tích theo Loại Câu hỏi, Kích thước Chữ và Phân loại Lỗi
 
@@ -204,7 +222,7 @@ Bảng 4 phân tích hiệu năng chi tiết của FRSA-PBCF trên 5 nhóm câu 
 
 Cả 5 nhóm câu hỏi đều cải thiện đồng bộ trên toàn bộ 4 thước đo, mạnh nhất ở nhóm **Số đếm và Số lượng** (+5.75 pp Token F1, +8.26 pp ANLS) và **Địa điểm** (+5.34 pp Token F1, vượt mốc 70.38%), vốn là những thông tin số nhà, số điện thoại, năm và địa chỉ nhỏ lẻ không thể suy đoán từ kiến thức ngôn ngữ nếu thiếu hình ảnh phóng đại. Trên riêng nhóm 30 câu hỏi có kích thước vùng chữ siêu nhỏ (chiếm chỉ 0.030%–0.262% diện tích ảnh trong tập phân tầng 100 câu), FRSA-PBCF nâng Token F1 từ 18.99% lên **25.40% (+6.41 pp)** và tăng gấp đôi tỷ lệ khớp tuyệt đối từ 3.33% lên **6.67%**, đồng thời tăng nhóm đa biển hiệu cạnh tranh (12 câu) từ 46.86% lên **52.46% (+5.60 pp)**.
 
-Xét về chuyển dịch phân loại kết quả trên toàn bộ 1,222 câu (Bảng 5 và Hình 4b), FRSA-PBCF tăng số câu **Khớp chính xác** từ 386 lên **453 (+67 câu)** và kéo giảm mạnh số ca **Ảo giác do tiền nghiệm ngôn ngữ** từ 534 xuống còn **451 (-83 ca)**, trong khi vẫn duy trì tuyệt đối **0 ca lặp câu rào đón thừa**. Nhóm **Nhầm dấu hoặc ký tự** tăng nhẹ từ 291 lên 306 do một bộ phận câu từng bị đoán sai hoàn toàn nay đã định vị đúng vị trí chữ nhưng vẫn gặp khó ở các ảnh gốc có độ phân giải thấp.
+Xét về chuyển dịch phân loại kết quả trên toàn bộ 1,222 câu như thống kê trong Bảng 5 và Hình 7b, FRSA-PBCF tăng số câu **Khớp chính xác** từ 386 lên **453 (+67 câu)** và kéo giảm mạnh số ca **Ảo giác do tiền nghiệm ngôn ngữ** từ 534 xuống còn **451 (-83 ca)**, trong khi vẫn duy trì tuyệt đối **0 ca lặp câu rào đón thừa**. Nhóm **Nhầm dấu hoặc ký tự** tăng nhẹ từ 291 lên 306 do một bộ phận câu từng bị đoán sai hoàn toàn nay đã định vị đúng vị trí chữ nhưng vẫn gặp khó ở các ảnh gốc có độ phân giải thấp.
 
 | Nhóm Kết quả (Tổng 1,222 câu) | Chỉ Giải mã Tương phản | FRSA-PBCF (Đề xuất) | Chênh lệch |
 | :--- | :---: | :---: | :---: |
@@ -214,15 +232,15 @@ Xét về chuyển dịch phân loại kết quả trên toàn bộ 1,222 câu (
 | Cắt cụt đáp án | 11 (0.9%) | 12 (1.0%) | +1 ca |
 | Lặp câu rào đón thừa | 0 (0.0%) | **0 (0.0%)** | Không đổi (0) |
 
-![Phân tích theo loại câu hỏi và chuyển dịch nhóm lỗi](figures/frsa_pbcf/fig4_qtypes_and_errors.png)
-*Hình 4: (a) Mức tăng Token F1 của FRSA-PBCF trên cả 5 loại câu hỏi; (b) Chuyển dịch phân loại kết quả trên 1,222 câu hỏi cho thấy giảm mạnh ảo giác tiền nghiệm và tăng rõ rệt số ca khớp hoàn toàn.*
+![Phân tích theo loại câu hỏi và chuyển dịch nhóm lỗi](figures/frsa_pbcf/fig7_qtypes_and_errors.png)
+*Hình 7: (a) Mức tăng Token F1 của FRSA-PBCF trên cả 5 loại câu hỏi; (b) Chuyển dịch phân loại kết quả trên 1,222 câu hỏi cho thấy giảm mạnh ảo giác tiền nghiệm và tăng rõ rệt số ca khớp hoàn toàn.*
 
 ### 4.5. Phân tích Định tính trên Ảnh Thực tế
 
-Hình 5 trình bày trực tiếp 6 ví dụ thực tế gồm ảnh gốc, vùng phóng đại và kết quả suy luận trước và sau khi áp dụng FRSA-PBCF. Ở 4 trường hợp đầu tiên, việc cô lập và phóng đại sắc nét vùng chữ nhỏ giúp mô hình đọc chuẩn xác số nhà "312", tên người viết chữ Việt "Phan Việt Chi" ở góc nhỏ dưới bìa sách (khắc phục việc đoán nhầm sang tên tác giả lớn "Gomi Taro"), nội dung dải băng rôn hẹp "Thi công gian hàng hội chợ Vietbuild", và chữ "HC" nhỏ phía trên bảng hiệu "Samsung" (tránh ảo giác ra "LG"). Hai trường hợp cuối minh họa hai hạn chế thực tế còn tồn đọng: ảnh gốc quá mờ dẫn tới nhầm chữ số 9 thành 0, hoặc biển hiệu đối thủ lớn hơn lấn át nhãn sản phẩm nhỏ cạnh bên.
+Hình 8 trình bày trực tiếp 6 ví dụ thực tế gồm ảnh gốc, vùng phóng đại và kết quả suy luận trước và sau khi áp dụng FRSA-PBCF. Ở 4 trường hợp đầu tiên, việc cô lập và phóng đại sắc nét vùng chữ nhỏ giúp mô hình đọc chuẩn xác số nhà "312", tên người viết chữ Việt "Phan Việt Chi" ở góc nhỏ dưới bìa sách (khắc phục việc đoán nhầm sang tên tác giả lớn "Gomi Taro"), nội dung dải băng rôn hẹp "Thi công gian hàng hội chợ Vietbuild", và chữ "HC" nhỏ phía trên bảng hiệu "Samsung" (tránh ảo giác ra "LG"). Hai trường hợp cuối minh họa hai hạn chế thực tế còn tồn đọng: ảnh gốc quá mờ dẫn tới nhầm chữ số 9 thành 0, hoặc biển hiệu đối thủ lớn hơn lấn át nhãn sản phẩm nhỏ cạnh bên.
 
-![Minh họa định tính trên ảnh thực tế](figures/frsa_pbcf/fig5_qualitative_examples.png)
-*Hình 5: Minh họa 4 trường hợp cải thiện điển hình và 2 trường hợp hạn chế còn tồn đọng cùng vùng ảnh được cắt phóng đại.*
+![Minh họa định tính trên ảnh thực tế](figures/frsa_pbcf/fig8_qualitative_examples.png)
+*Hình 8: Minh họa 4 trường hợp cải thiện điển hình và 2 trường hợp hạn chế còn tồn đọng cùng vùng ảnh được cắt phóng đại.*
 
 ### 4.6. Hiệu năng Tính toán
 
