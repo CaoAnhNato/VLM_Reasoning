@@ -1,0 +1,32 @@
+{
+  "adapter": "Hierarchical tree zoom-in/zoom-out guided by last-query attention energy and first-token confidence; [Global, BestZoom] greedy decoding",
+  "dataset_sha256": "06215835169a43bd7b75f095f18b32dfa743d9186c6e90c54fc350040e8013b5",
+  "gpu": "Tesla T4",
+  "image_count": 400,
+  "image_preprocessing": {
+    "dynamic_grid_max_patches": 6,
+    "input_size": 448,
+    "num_image_tokens_per_tile": 256,
+    "thumbnail_when_multi_tile": true
+  },
+  "max_new_tokens": 48,
+  "method_id": "zoomeye_vintern_qwen2_experimental_port",
+  "method_label": "ZoomEye tree-based hierarchical image exploration; experimental Vintern/Qwen2 port",
+  "model_id": "5CD-AI/Vintern-1B-v3_5",
+  "model_revision": "ec2e328c74b76d17e8ba6abbc1a4308d0a07962b",
+  "paper": "EMNLP 2025 (Tree-Based Image Exploration)",
+  "parameters": {
+    "backtrack_conf": 0.45,
+    "conf_stop": 0.75,
+    "decode": "greedy",
+    "margin": 0.15,
+    "max_depth": 2,
+    "max_visited_nodes": 4
+  },
+  "precision": "fp16",
+  "prompt_template_id": "ocr_short_vi_v2",
+  "qa_count": 1222,
+  "seed": 42,
+  "source_repository": "https://github.com/om-ai-lab/ZoomEye",
+  "transformers": "5.22.1"
+}

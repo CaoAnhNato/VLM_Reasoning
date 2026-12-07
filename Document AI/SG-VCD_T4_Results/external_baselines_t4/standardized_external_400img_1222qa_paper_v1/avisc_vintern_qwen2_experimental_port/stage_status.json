@@ -1,0 +1,21 @@
+{
+  "method_id": "avisc_vintern_qwen2_experimental_port",
+  "smoke_pass": true,
+  "smoke_successful_qids": 20,
+  "smoke_expected_qids": 20,
+  "new_smoke_successes": 20,
+  "new_smoke_failures": 0,
+  "started_or_resumed_at_utc": "2026-12-05T09:47:21.074191+00:00",
+  "status": "FULL_PASS",
+  "full_successful_qids": 1222,
+  "full_expected_qids": 1222,
+  "new_full_successes": 1202,
+  "new_full_failures": 0,
+  "completed_at_utc": "2026-12-05T10:21:21.250768+00:00",
+  "metrics_percent": {
+    "em": 24.222585924713584,
+    "token_f1": 56.024719733476076,
+    "substring": 55.728314238952535,
+    "anls": 45.08642064863288
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "method_id": "vintern_3b_beta_zeroshot_reference",
+  "status": "FULL_PASS",
+  "full_successful_qids": 1222,
+  "full_expected_qids": 1222,
+  "metrics_percent": {
+    "em": 16.53027823240589,
+    "token_f1": 49.73063000546573,
+    "substring": 61.53846153846154,
+    "anls": 30.800375710296382
+  }
+}

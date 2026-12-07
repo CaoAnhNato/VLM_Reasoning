@@ -1,0 +1,30 @@
+{
+  "adapter": "4 overlapping quadrant sub-images + global view; last-query visual attention weighting; top-K region logit ensemble + APC",
+  "dataset_sha256": "06215835169a43bd7b75f095f18b32dfa743d9186c6e90c54fc350040e8013b5",
+  "gpu": "Tesla T4",
+  "image_count": 400,
+  "image_preprocessing": {
+    "dynamic_grid_max_patches": 6,
+    "input_size": 448,
+    "num_image_tokens_per_tile": 256,
+    "thumbnail_when_multi_tile": true
+  },
+  "max_new_tokens": 48,
+  "method_id": "ed_fasted_vintern_qwen2_experimental_port",
+  "method_label": "ED/FastED attention-guided multi-region ensemble decoding; experimental Vintern/Qwen2 port",
+  "model_id": "5CD-AI/Vintern-1B-v3_5",
+  "model_revision": "ec2e328c74b76d17e8ba6abbc1a4308d0a07962b",
+  "paper": "ICLR 2025 (Attention-Guided Ensemble Decoding)",
+  "parameters": {
+    "apc_beta": 0.5,
+    "decode": "greedy",
+    "overlap": 0.1,
+    "top_k_regions": 3
+  },
+  "precision": "fp16",
+  "prompt_template_id": "ocr_short_vi_v2",
+  "qa_count": 1222,
+  "seed": 42,
+  "source_repository": "https://github.com/yjch00/ED",
+  "transformers": "5.22.1"
+}

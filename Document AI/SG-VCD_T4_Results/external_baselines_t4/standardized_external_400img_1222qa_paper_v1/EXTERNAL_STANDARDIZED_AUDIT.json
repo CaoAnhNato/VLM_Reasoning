@@ -1,0 +1,148 @@
+{
+  "dataset_sha256": "06215835169a43bd7b75f095f18b32dfa743d9186c6e90c54fc350040e8013b5",
+  "model_revision": "ec2e328c74b76d17e8ba6abbc1a4308d0a07962b",
+  "prompt_template_id": "ocr_short_vi_v2",
+  "image_preprocessing": {
+    "input_size": 448,
+    "max_dynamic_patch": 6
+  },
+  "methods": [
+    {
+      "method": "avisc_vintern_qwen2_experimental_port",
+      "status": "FULL_PASS",
+      "qids": 1222,
+      "expected": 1222,
+      "metrics_percent": {
+        "em": 24.222585924713584,
+        "token_f1": 56.024719733476076,
+        "substring": 55.728314238952535,
+        "anls": 45.08642064863288
+      }
+    },
+    {
+      "method": "pai_vintern_qwen2_experimental_port",
+      "status": "FULL_PASS",
+      "qids": 1222,
+      "expected": 1222,
+      "metrics_percent": {
+        "em": 23.404255319148938,
+        "token_f1": 54.279885397531636,
+        "substring": 59.41080196399346,
+        "anls": 41.23668428608011
+      }
+    },
+    {
+      "method": "ed_fasted_vintern_qwen2_experimental_port",
+      "status": "INCOMPLETE",
+      "qids": 0,
+      "expected": 1222,
+      "metrics_percent": {}
+    },
+    {
+      "method": "zoomeye_vintern_qwen2_experimental_port",
+      "status": "INCOMPLETE",
+      "qids": 0,
+      "expected": 1222,
+      "metrics_percent": {}
+    },
+    {
+      "method": "vintern_3b_beta_zeroshot_reference",
+      "status": "FULL_PASS",
+      "qids": 1222,
+      "expected": 1222,
+      "metrics_percent": {
+        "em": 16.53027823240589,
+        "token_f1": 49.73063000546573,
+        "substring": 61.53846153846154,
+        "anls": 30.800375710296382
+      }
+    }
+  ],
+  "all_runnable_external_full_pass": false,
+  "feasibility": [
+    {
+      "method": "HALC",
+      "repo": "https://github.com/BillChan226/HALC",
+      "commit": "c757ced4f1f26d992e6e7200a44d3b899bb000af",
+      "status": "BLOCKED_NO_VINTERN_ADAPTER",
+      "reported_backbones": [
+        "minigpt4-v2",
+        "instructblip",
+        "llava-1.5",
+        "mplug-owl2"
+      ],
+      "readme_mentions_vintern_family": false,
+      "reason": "Official README architecture matrix does not list Vintern/InternVL/Qwen2. No cross-backbone inference permitted."
+    },
+    {
+      "method": "SECOND",
+      "repo": "https://github.com/AIDASLab/SECOND",
+      "commit": "4ad65872d9c03ea7b60ea68c2b663d22a373ec33",
+      "status": "BLOCKED_NO_VINTERN_ADAPTER",
+      "readme_mentions_vintern_family": false,
+      "llava_vicuna_components": [
+        "lmms-eval-vicuna",
+        "lmms-eval-vicuna/lmms_eval",
+        "lmms-eval-vicuna/logging",
+        "lmms-eval-vicuna/tools",
+        "lmms-eval-vicuna/.github",
+        "lmms-eval-vicuna/miscs",
+        "lmms-eval-vicuna/docs",
+        "lmms-eval-vicuna/LLaVA-NeXT",
+        "lmms-eval-vicuna/lmms_eval/loggers",
+        "lmms-eval-vicuna/lmms_eval/tasks",
+        "lmms-eval-vicuna/lmms_eval/caching",
+        "lmms-eval-vicuna/lmms_eval/filters",
+        "lmms-eval-vicuna/lmms_eval/api",
+        "lmms-eval-vicuna/lmms_eval/models",
+        "lmms-eval-vicuna/tools/lite",
+        "lmms-eval-vicuna/tools/live_bench",
+        "lmms-eval-vicuna/.github/workflows",
+        "lmms-eval-vicuna/LLaVA-NeXT/docs",
+        "lmms-eval-vicuna/LLaVA-NeXT/playground",
+        "lmms-eval-vicuna/LLaVA-NeXT/trl",
+        "lmms-eval-vicuna/LLaVA-NeXT/llava",
+        "lmms-eval-vicuna/LLaVA-NeXT/playground/demo",
+        "lmms-eval-vicuna/LLaVA-NeXT/trl/extras",
+        "lmms-eval-vicuna/LLaVA-NeXT/trl/trainer",
+        "lmms-eval-vicuna/LLaVA-NeXT/trl/environment",
+        "lmms-eval-vicuna/LLaVA-NeXT/trl/models",
+        "lmms-eval-vicuna/LLaVA-NeXT/llava/model",
+        "lmms-eval-vicuna/LLaVA-NeXT/llava/eval",
+        "lmms-eval-vicuna/LLaVA-NeXT/llava/serve",
+        "lmms-eval-vicuna/LLaVA-NeXT/llava/train"
+      ],
+      "reason": "Official implementation is organized around lmms-eval-vicuna/LLaVA-NeXT; no verified Vintern adapter found."
+    },
+    {
+      "method": "VEGD",
+      "paper": "https://arxiv.org/abs/2611.25524",
+      "status": "PAPER_ONLY_NO_VERIFIED_RUNNER",
+      "reason": "No official source repository URL verified in this notebook run; no predictions generated."
+    },
+    {
+      "method": "AvisC",
+      "status": "EXPERIMENTAL_VINTERN_QWEN2_PORT",
+      "source_commit": "772eba499dcbda0eaaf844fda2fdf5057dcd0175",
+      "note": "Qwen2 attention adapter; not author-validated on Vintern."
+    },
+    {
+      "method": "PAI",
+      "status": "EXPERIMENTAL_VINTERN_QWEN2_PORT",
+      "source_commit": "9bbd8bd57a0b0923f996197e4bd3e02cc10b8d58",
+      "note": "Qwen2 attention adapter; not author-validated on Vintern."
+    },
+    {
+      "method": "ED/FastED",
+      "status": "EXPERIMENTAL_VINTERN_QWEN2_PORT",
+      "repo": "https://github.com/yjch00/ED",
+      "note": "ICLR 2025 multi-region attention ensemble; Vintern/Qwen2 port."
+    },
+    {
+      "method": "ZoomEye",
+      "status": "EXPERIMENTAL_VINTERN_QWEN2_PORT",
+      "repo": "https://github.com/om-ai-lab/ZoomEye",
+      "note": "EMNLP 2025 tree-based exploration; Vintern/Qwen2 port."
+    }
+  ]
+}

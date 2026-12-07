@@ -1,0 +1,15 @@
+{
+  "method_id": "vintern_3b_beta_zeroshot_reference",
+  "n_predictions": 1222,
+  "n_expected": 1222,
+  "full_1222_qid_coverage": true,
+  "ground_truth": "Original GT only; no independent Verified GT",
+  "dataset_sha256": "06215835169a43bd7b75f095f18b32dfa743d9186c6e90c54fc350040e8013b5",
+  "prompt_template_id": "ocr_short_vi_v2",
+  "metrics_percent": {
+    "em": 16.53027823240589,
+    "token_f1": 49.73063000546573,
+    "substring": 61.53846153846154,
+    "anls": 30.800375710296382
+  }
+}

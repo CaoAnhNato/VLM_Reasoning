@@ -1,0 +1,15 @@
+{
+  "method_id": "ed_fasted_vintern_qwen2_experimental_port",
+  "n_predictions": 1222,
+  "n_expected": 1222,
+  "full_1222_qid_coverage": true,
+  "ground_truth": "Original GT only; no independent Verified GT",
+  "dataset_sha256": "06215835169a43bd7b75f095f18b32dfa743d9186c6e90c54fc350040e8013b5",
+  "prompt_template_id": "ocr_short_vi_v2",
+  "metrics_percent": {
+    "em": 13.666121112929623,
+    "token_f1": 42.1884825749009,
+    "substring": 39.60720130932897,
+    "anls": 27.720893056294138
+  }
+}

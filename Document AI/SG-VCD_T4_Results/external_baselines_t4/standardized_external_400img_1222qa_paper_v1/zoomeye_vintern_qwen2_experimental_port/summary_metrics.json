@@ -1,0 +1,15 @@
+{
+  "method_id": "zoomeye_vintern_qwen2_experimental_port",
+  "n_predictions": 1222,
+  "n_expected": 1222,
+  "full_1222_qid_coverage": true,
+  "ground_truth": "Original GT only; no independent Verified GT",
+  "dataset_sha256": "06215835169a43bd7b75f095f18b32dfa743d9186c6e90c54fc350040e8013b5",
+  "prompt_template_id": "ocr_short_vi_v2",
+  "metrics_percent": {
+    "em": 21.112929623567922,
+    "token_f1": 50.48934923624087,
+    "substring": 50.57283142389525,
+    "anls": 37.751127576050344
+  }
+}

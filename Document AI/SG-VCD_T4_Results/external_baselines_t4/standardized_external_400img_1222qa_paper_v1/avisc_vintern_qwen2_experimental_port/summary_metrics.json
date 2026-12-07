@@ -1,0 +1,15 @@
+{
+  "method_id": "avisc_vintern_qwen2_experimental_port",
+  "n_predictions": 1222,
+  "n_expected": 1222,
+  "full_1222_qid_coverage": true,
+  "ground_truth": "Original GT only; no independent Verified GT",
+  "dataset_sha256": "06215835169a43bd7b75f095f18b32dfa743d9186c6e90c54fc350040e8013b5",
+  "prompt_template_id": "ocr_short_vi_v2",
+  "metrics_percent": {
+    "em": 24.222585924713584,
+    "token_f1": 56.024719733476076,
+    "substring": 55.728314238952535,
+    "anls": 45.08642064863288
+  }
+}

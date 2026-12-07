@@ -1,0 +1,32 @@
+{
+  "dataset_sha256": "06215835169a43bd7b75f095f18b32dfa743d9186c6e90c54fc350040e8013b5",
+  "model_revision": "ec2e328c74b76d17e8ba6abbc1a4308d0a07962b",
+  "prompt_template_id": "ocr_short_vi_v2",
+  "methods": [
+    {
+      "method": "avisc_vintern_qwen2_experimental_port",
+      "status": "FULL_PASS",
+      "qids": 1222,
+      "expected": 1222,
+      "metrics_percent": {
+        "em": 24.222585924713584,
+        "token_f1": 56.024719733476076,
+        "substring": 55.728314238952535,
+        "anls": 45.08642064863288
+      }
+    },
+    {
+      "method": "pai_vintern_qwen2_experimental_port",
+      "status": "FULL_PASS",
+      "qids": 1222,
+      "expected": 1222,
+      "metrics_percent": {
+        "em": 23.404255319148938,
+        "token_f1": 54.279885397531636,
+        "substring": 59.41080196399346,
+        "anls": 41.23668428608011
+      }
+    }
+  ],
+  "all_part1_full_pass": true
+}
