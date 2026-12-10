@@ -1,0 +1,66 @@
+{
+  "config": {
+    "tau_sal": 0.25,
+    "p_ctx": 0.6,
+    "lambda_cf": 0.35,
+    "tau_len": 0.15,
+    "focus_mode": "crop_joint",
+    "model_name": "5CD-AI/Vintern-1B-v3_5",
+    "dtype": "bf16",
+    "split": "full",
+    "output_dir": "/content/out/v1b_v13_full",
+    "max_new_tokens": 48
+  },
+  "tunable_params": {
+    "tau_sal": 0.25,
+    "p_ctx": 0.6,
+    "lambda_cf": 0.35,
+    "tau_len": 0.15
+  },
+  "capability_telemetry": {
+    "model_name": "5CD-AI/Vintern-1B-v3_5",
+    "arch": "internvl",
+    "attn_implementation": "sdpa",
+    "num_layers": 24,
+    "middle_band_layers": [
+      14,
+      16,
+      18,
+      20
+    ],
+    "supports_mrope": false,
+    "supports_logits_to_keep": true,
+    "supports_multiview": true,
+    "dynamic_cache_mode": "layers",
+    "img_proc_max_pixels": null,
+    "img_proc_longest_edge": null
+  },
+  "env_probe": {
+    "python_version": "3.13.16",
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.1",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "cudnn_enabled": true,
+    "device_name": "NVIDIA L4"
+  },
+  "model_name": "5CD-AI/Vintern-1B-v3_5",
+  "arch": "vintern",
+  "focus_mode": "crop_joint",
+  "max_new_tokens": 48,
+  "split": "full",
+  "limit": 0,
+  "dataset": "results/swintextspotter_auto_annot/answer_bboxes_400_verified.json",
+  "data_dir": "data/vitextvqa",
+  "output_dir": "/content/out/v1b_v13_full",
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "mock": false,
+  "multi_proc": 6,
+  "num_workers": 1,
+  "total_time_s": 2476.932,
+  "peak_vram_allocated_gb": 14.876,
+  "peak_vram_reserved_gb": 15.399,
+  "total_evaluated_samples": 1222,
+  "timestamp_utc": "2026-12-09T12:11:22.657026+00:00"
+}

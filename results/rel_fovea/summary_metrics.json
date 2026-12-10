@@ -1,0 +1,123 @@
+{
+  "total_evaluated_samples": 1222,
+  "stage1": {
+    "mean_iou_pct": 9.56,
+    "mean_recall_pct": 79.58,
+    "mean_gt_inclusion_recall_pct": 79.58,
+    "mean_precision_pct": 10.57,
+    "hit_rate_iou_03_pct": 7.36,
+    "hit_rate_iou_05_pct": 1.72,
+    "hit_rate_recall_05_pct": 80.03,
+    "multi_box_hit_rate_pct": 80.11,
+    "multi_box_text_coverage_pct": 80.11,
+    "sub_coverage_recall_pct": 79.53
+  },
+  "stage2": {
+    "exact_match_gt_pct": 46.56,
+    "vqa_acc_gt_pct": 46.56,
+    "f1_gt_pct": 70.43,
+    "substring_match_gt_pct": 59.9,
+    "anls_gt_pct": 66.45,
+    "exact_match_verified_pct": 51.64,
+    "vqa_acc_verified_pct": 51.47,
+    "f1_verified_pct": 73.5,
+    "substring_match_verified_pct": 64.65,
+    "anls_verified_pct": 68.12
+  },
+  "performance": {
+    "avg_latency_s": 10.749,
+    "throughput_samples_per_min": 5.58
+  },
+  "composite_pct": 69.08,
+  "gate_active_count": 1039,
+  "gate_active_rate_pct": 85.02,
+  "secondary_region_count": 212,
+  "secondary_region_rate_pct": 17.35,
+  "peak_vram_allocated_gb": 14.876,
+  "peak_vram_reserved_gb": 15.399,
+  "capability_telemetry": {
+    "model_name": "5CD-AI/Vintern-1B-v3_5",
+    "arch": "internvl",
+    "attn_implementation": "sdpa",
+    "num_layers": 24,
+    "middle_band_layers": [
+      14,
+      16,
+      18,
+      20
+    ],
+    "supports_mrope": false,
+    "supports_logits_to_keep": true,
+    "supports_multiview": true,
+    "dynamic_cache_mode": "layers",
+    "img_proc_max_pixels": null,
+    "img_proc_longest_edge": null
+  },
+  "env_probe": {
+    "python_version": "3.13.16",
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.1",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "cudnn_enabled": true,
+    "device_name": "NVIDIA L4"
+  },
+  "unseen_340_images": {
+    "total_evaluated_samples": 1026,
+    "stage1": {
+      "mean_iou_pct": 9.34,
+      "mean_recall_pct": 79.7,
+      "mean_gt_inclusion_recall_pct": 79.7,
+      "mean_precision_pct": 10.38,
+      "hit_rate_iou_03_pct": 7.02,
+      "hit_rate_iou_05_pct": 1.75,
+      "hit_rate_recall_05_pct": 80.12,
+      "multi_box_hit_rate_pct": 80.21,
+      "multi_box_text_coverage_pct": 80.21,
+      "sub_coverage_recall_pct": 79.65
+    },
+    "stage2": {
+      "exact_match_gt_pct": 46.3,
+      "vqa_acc_gt_pct": 46.3,
+      "f1_gt_pct": 69.71,
+      "substring_match_gt_pct": 59.65,
+      "anls_gt_pct": 65.56,
+      "exact_match_verified_pct": 51.27,
+      "vqa_acc_verified_pct": 51.07,
+      "f1_verified_pct": 72.9,
+      "substring_match_verified_pct": 64.23,
+      "anls_verified_pct": 67.21
+    },
+    "performance": {
+      "avg_latency_s": 10.608,
+      "throughput_samples_per_min": 5.66
+    },
+    "composite_pct": 68.56,
+    "unique_images_count": 340,
+    "gate_active_count": 867,
+    "gate_active_rate_pct": 84.5,
+    "secondary_region_count": 176,
+    "secondary_region_rate_pct": 17.15
+  },
+  "run_metadata": {
+    "model_name": "5CD-AI/Vintern-1B-v3_5",
+    "arch": "vintern",
+    "focus_mode": "crop_joint",
+    "max_new_tokens": 48,
+    "split": "full",
+    "limit": 0,
+    "dataset": "results/swintextspotter_auto_annot/answer_bboxes_400_verified.json",
+    "data_dir": "data/vitextvqa",
+    "output_dir": "/content/out/v1b_v13_full",
+    "device": "cuda",
+    "dtype": "bfloat16",
+    "mock": false,
+    "multi_proc": 6,
+    "num_workers": 1,
+    "total_time_s": 2476.932,
+    "peak_vram_allocated_gb": 14.876,
+    "peak_vram_reserved_gb": 15.399,
+    "total_evaluated_samples": 1222,
+    "timestamp_utc": "2026-12-09T12:11:22.657026+00:00"
+  }
+}

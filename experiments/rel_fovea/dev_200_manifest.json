@@ -1,0 +1,2802 @@
+[
+  {
+    "question_id": 2729,
+    "image_name": "1014.jpg",
+    "question": "bức hình này được chèn nội dung gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 2.0163,
+      "image_width": 650,
+      "image_height": 433,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 2815,
+    "image_name": "1032.jpg",
+    "question": "cuốn sách được xuất bản bởi nhà xuất bản nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.8523,
+      "image_width": 3120,
+      "image_height": 4160,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3101,
+    "image_name": "1129.jpg",
+    "question": "tên của quán ăn ở phía xa bức hình tên gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.5317,
+      "image_width": 1280,
+      "image_height": 720,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3155,
+    "image_name": "1149.jpg",
+    "question": "bãi tắm phú nhuận thông báo gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 4.6312,
+      "image_width": 600,
+      "image_height": 400,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3234,
+    "image_name": "1181.jpg",
+    "question": "giới hạn một người được mua bao nhiêu kg ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.2199,
+      "image_width": 720,
+      "image_height": 480,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3311,
+    "image_name": "1211.jpg",
+    "question": "đây là đâu ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 5.3916,
+      "image_width": 800,
+      "image_height": 445,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3314,
+    "image_name": "1212.jpg",
+    "question": "tên bức hình là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 7.8017,
+      "image_width": 600,
+      "image_height": 400,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3477,
+    "image_name": "1271.jpg",
+    "question": "thể loại cuốn sách này là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 20.3654,
+      "image_width": 604,
+      "image_height": 435,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3495,
+    "image_name": "1276.jpg",
+    "question": "câu khẩu hiệu ở trên cuốn sách là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 6.4841,
+      "image_width": 800,
+      "image_height": 533,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3542,
+    "image_name": "1290.jpg",
+    "question": "người đang phát biểu thuộc đơn vị nào của nước chxhcn việt nam ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 3.0435,
+      "image_width": 2048,
+      "image_height": 1367,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3608,
+    "image_name": "1311.jpg",
+    "question": "địa chỉ của tiệm just fresh là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.2609,
+      "image_width": 1920,
+      "image_height": 2560,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3618,
+    "image_name": "1313.jpg",
+    "question": "câu khẩu hiệu của quầy giải khát là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 2.3008,
+      "image_width": 480,
+      "image_height": 320,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3650,
+    "image_name": "1321.jpg",
+    "question": "địa chỉ của công ty này là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.8833,
+      "image_width": 960,
+      "image_height": 540,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3731,
+    "image_name": "1347.jpg",
+    "question": "mọi người cần chung sức đồng lòng để làm gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 4.6285,
+      "image_width": 1024,
+      "image_height": 576,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3737,
+    "image_name": "1350.jpg",
+    "question": "tấm ảnh này đang nói về việc khám phá ở đâu ?",
+    "stratum": {
+      "question_type": "where",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 4.4752,
+      "image_width": 1000,
+      "image_height": 800,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3767,
+    "image_name": "1366.jpg",
+    "question": "đình phong quán có đặt tiệc như thế nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.6008,
+      "image_width": 1920,
+      "image_height": 1440,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 403,
+    "image_name": "137.jpg",
+    "question": "đây là đâu ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 2.3154,
+      "image_width": 700,
+      "image_height": 525,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3787,
+    "image_name": "1373.jpg",
+    "question": "mọi người đang ngồi ở phố gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.2016,
+      "image_width": 700,
+      "image_height": 525,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3811,
+    "image_name": "1379.jpg",
+    "question": "nguồn của tấm ảnh này là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.5024,
+      "image_width": 424,
+      "image_height": 500,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3840,
+    "image_name": "1390.jpg",
+    "question": "nguồn của tấm ảnh này là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.8733,
+      "image_width": 1000,
+      "image_height": 1000,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3873,
+    "image_name": "1401.jpg",
+    "question": "nơi này tên là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 23.4337,
+      "image_width": 1280,
+      "image_height": 720,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3936,
+    "image_name": "1422.jpg",
+    "question": "chương trình này mở bán trực tiếp ở siêu thị nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 3.079,
+      "image_width": 318,
+      "image_height": 158,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 3942,
+    "image_name": "1424.jpg",
+    "question": "các hộp bánh màu xanh dương có vỏ ngoài màu đỏ là bánh gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.1032,
+      "image_width": 820,
+      "image_height": 546,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 4008,
+    "image_name": "1442.jpg",
+    "question": "buổi lễ trong ảnh là lễ gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 1.8667,
+      "image_width": 750,
+      "image_height": 500,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 4056,
+    "image_name": "1458.jpg",
+    "question": "người phiên dịch cuốn sách này là ai ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.6606,
+      "image_width": 3456,
+      "image_height": 4608,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 4087,
+    "image_name": "1468.jpg",
+    "question": "ai là nhà xuất bản cuốn sách này ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.5611,
+      "image_width": 1124,
+      "image_height": 1500,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 4104,
+    "image_name": "1474.jpg",
+    "question": "cửa hàng thời trang trong bức hình có chính sách như thế nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 7.2271,
+      "image_width": 1280,
+      "image_height": 960,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 4186,
+    "image_name": "1501.jpg",
+    "question": "dòng chữ màu trắng được chèn vào giữa bức hình có nội dung gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 28.2208,
+      "image_width": 1500,
+      "image_height": 1120,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 4189,
+    "image_name": "1503.jpg",
+    "question": "bức hình này được chụp ở đâu ?",
+    "stratum": {
+      "question_type": "where",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.7608,
+      "image_width": 800,
+      "image_height": 600,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 4248,
+    "image_name": "1520.jpg",
+    "question": "chương trình thời sự này đang diễn ra trên kênh nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.9089,
+      "image_width": 1550,
+      "image_height": 872,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 4304,
+    "image_name": "1539.jpg",
+    "question": "ở khu vực này cần chú ý điều gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.71,
+      "image_width": 597,
+      "image_height": 402,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 4461,
+    "image_name": "1587.jpg",
+    "question": "cô gái đang đi qua sạp quần áo nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 3.5265,
+      "image_width": 1200,
+      "image_height": 900,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 4600,
+    "image_name": "1631.jpg",
+    "question": "cửa hàng mỹ nghệ công giáo này tên gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 17.062,
+      "image_width": 1536,
+      "image_height": 946,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 4604,
+    "image_name": "1632.jpg",
+    "question": "đám đông này đang đứng ở đâu ?",
+    "stratum": {
+      "question_type": "where",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.2592,
+      "image_width": 1024,
+      "image_height": 829,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 4661,
+    "image_name": "1651.jpg",
+    "question": "khu di tích lịch sử các bé học sinh đang thăm quan tên gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 3.3301,
+      "image_width": 1280,
+      "image_height": 960,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 4662,
+    "image_name": "1652.jpg",
+    "question": "tên của quán ăn hàn quốc này là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 3.7748,
+      "image_width": 1080,
+      "image_height": 1440,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 4681,
+    "image_name": "1656.jpg",
+    "question": "chương trình giáo dục trong tấm bảng là của nước nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.6169,
+      "image_width": 3264,
+      "image_height": 2448,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 4700,
+    "image_name": "1664.jpg",
+    "question": "đây là thương hiệu gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 14.3542,
+      "image_width": 720,
+      "image_height": 480,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 4721,
+    "image_name": "1671.jpg",
+    "question": "khu phố bên trái cửa hàng thú cưng như thế nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.5083,
+      "image_width": 1200,
+      "image_height": 900,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 4809,
+    "image_name": "1692.jpg",
+    "question": "mọi người đang mua sắm ở đâu ?",
+    "stratum": {
+      "question_type": "where",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.3895,
+      "image_width": 960,
+      "image_height": 595,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 4857,
+    "image_name": "1706.jpg",
+    "question": "tấm bảng nói hãy chung tay , góp sức xây dựng thành phố vĩnh long như thế nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 19.4469,
+      "image_width": 800,
+      "image_height": 600,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 5034,
+    "image_name": "1771.jpg",
+    "question": "kinh oanh fashion chuyên về lĩnh vực gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 35.1981,
+      "image_width": 1200,
+      "image_height": 900,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 5042,
+    "image_name": "1775.jpg",
+    "question": "quán cơm nghĩa tình tọa lạc tại đâu ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 4.0249,
+      "image_width": 2000,
+      "image_height": 1125,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 5071,
+    "image_name": "1784.jpg",
+    "question": "trong ba số điện thoại , số điện thoại ở giữa là số gì ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.535,
+      "image_width": 800,
+      "image_height": 600,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 5080,
+    "image_name": "1788.jpg",
+    "question": "buổi lễ khởi công này được tổ chức vào ngày nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.4125,
+      "image_width": 800,
+      "image_height": 500,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 5161,
+    "image_name": "1814.jpg",
+    "question": "người sáng tác cuốn sách này tên là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.6636,
+      "image_width": 3024,
+      "image_height": 4032,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 5226,
+    "image_name": "1834.jpg",
+    "question": "chủ sở hữu tấm ảnh này là ai ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 2.2702,
+      "image_width": 800,
+      "image_height": 533,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 5261,
+    "image_name": "1845.jpg",
+    "question": "nơi trong ảnh là nơi nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 4.8757,
+      "image_width": 640,
+      "image_height": 411,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 5294,
+    "image_name": "1854.jpg",
+    "question": "chương trình trợ giá này áp dụng vào các ngày nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 5.0198,
+      "image_width": 580,
+      "image_height": 522,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 5416,
+    "image_name": "1892.jpg",
+    "question": "địa chỉ của quán xiu là ở đâu ?",
+    "stratum": {
+      "question_type": "where",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.028,
+      "image_width": 759,
+      "image_height": 506,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 5487,
+    "image_name": "1912.jpg",
+    "question": "số điện thoại liên lạc cho cửa hàng xăng dầu này là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.2632,
+      "image_width": 960,
+      "image_height": 720,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 5556,
+    "image_name": "1930.jpg",
+    "question": "địa chỉ của công ty nesa là ở đâu ?",
+    "stratum": {
+      "question_type": "where",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 8.3246,
+      "image_width": 676,
+      "image_height": 511,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 5574,
+    "image_name": "1935.jpg",
+    "question": "nguồn của tấm ảnh này là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 2.6911,
+      "image_width": 751,
+      "image_height": 500,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 5758,
+    "image_name": "1988.jpg",
+    "question": "giá của miến dong bình liêu là bao nhiêu ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.4242,
+      "image_width": 512,
+      "image_height": 288,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 5859,
+    "image_name": "2025.jpg",
+    "question": "địa chỉ của hương mai ở đâu ?",
+    "stratum": {
+      "question_type": "where",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.6608,
+      "image_width": 660,
+      "image_height": 421,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 5865,
+    "image_name": "2026.jpg",
+    "question": "buổi trưa ở đây bán gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 15.2141,
+      "image_width": 640,
+      "image_height": 400,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 5879,
+    "image_name": "2032.jpg",
+    "question": "bức hình này của ai ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.336,
+      "image_width": 750,
+      "image_height": 500,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 611,
+    "image_name": "206.jpg",
+    "question": "nhà hàng này tên gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 4.9693,
+      "image_width": 512,
+      "image_height": 377,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 5973,
+    "image_name": "2065.jpg",
+    "question": "số nhà này là bao nhiêu ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.3587,
+      "image_width": 679,
+      "image_height": 680,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 5989,
+    "image_name": "2073.jpg",
+    "question": "đây là đâu ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.7905,
+      "image_width": 650,
+      "image_height": 431,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 6017,
+    "image_name": "2086.jpg",
+    "question": "số thẻ này là bao nhiêu ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.7109,
+      "image_width": 1536,
+      "image_height": 2048,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 6107,
+    "image_name": "2123.jpg",
+    "question": "ở trước cổng chợ bên phải là tiệm tên gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.6099,
+      "image_width": 700,
+      "image_height": 486,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 6117,
+    "image_name": "2126.jpg",
+    "question": "địa chỉ cửa hàng ở đâu ?",
+    "stratum": {
+      "question_type": "where",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 2.7108,
+      "image_width": 640,
+      "image_height": 728,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 6212,
+    "image_name": "2155.jpg",
+    "question": "bên tay phải là quầy gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.3211,
+      "image_width": 1500,
+      "image_height": 843,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 6218,
+    "image_name": "2158.jpg",
+    "question": "cuốn sách này tên gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.6075,
+      "image_width": 3024,
+      "image_height": 4032,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 6242,
+    "image_name": "2165.jpg",
+    "question": "số nhà quán phở là bao nhiêu ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.5636,
+      "image_width": 720,
+      "image_height": 450,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 6265,
+    "image_name": "2173.jpg",
+    "question": "diễn ra lần thứ mấy ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.4398,
+      "image_width": 1280,
+      "image_height": 720,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 6298,
+    "image_name": "2181.jpg",
+    "question": "cuốn sách này dành cho lớp mấy ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 4.1009,
+      "image_width": 1920,
+      "image_height": 2560,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 6310,
+    "image_name": "2184.jpg",
+    "question": "cuốn sách này do ai viết ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.4098,
+      "image_width": 4624,
+      "image_height": 3468,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 6322,
+    "image_name": "2188.jpg",
+    "question": "cuốn sách này viết về dịp nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 4.6165,
+      "image_width": 960,
+      "image_height": 1280,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 6332,
+    "image_name": "2191.jpg",
+    "question": "cuốn sách này tên gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 8.4667,
+      "image_width": 1200,
+      "image_height": 1200,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 655,
+    "image_name": "222.jpg",
+    "question": "tư vấn và kiểm tra sức khỏe trước hôn nhân là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 3.418,
+      "image_width": 1280,
+      "image_height": 720,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 665,
+    "image_name": "225.jpg",
+    "question": "tên của tiệm thuốc là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.9431,
+      "image_width": 546,
+      "image_height": 301,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 6668,
+    "image_name": "2309.jpg",
+    "question": "thương hiệu tại trợ cho sản phẩm này là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.9584,
+      "image_width": 600,
+      "image_height": 425,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 6692,
+    "image_name": "2318.jpg",
+    "question": "bảo tàng này trưng bày về lực lượng nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.0893,
+      "image_width": 640,
+      "image_height": 426,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 6746,
+    "image_name": "2334.jpg",
+    "question": "hình ảnh được lấy nguồn từ đâu ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.6583,
+      "image_width": 1514,
+      "image_height": 771,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 6763,
+    "image_name": "2340.jpg",
+    "question": "trường này thuộc sở giáo dục và đào tạo nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 1.9062,
+      "image_width": 968,
+      "image_height": 726,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 6813,
+    "image_name": "2354.jpg",
+    "question": "acb là ngân hàng gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.6112,
+      "image_width": 650,
+      "image_height": 740,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 715,
+    "image_name": "244.jpg",
+    "question": "gạo ở đây được nhập khẩu từ đâu ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.3428,
+      "image_width": 800,
+      "image_height": 474,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 7103,
+    "image_name": "2456.jpg",
+    "question": "quán bún đậu có tên là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 6.2667,
+      "image_width": 800,
+      "image_height": 450,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 721,
+    "image_name": "246.jpg",
+    "question": "giá bán của các loại sản phẩm được khuyến mãi ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.175,
+      "image_width": 800,
+      "image_height": 600,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 7130,
+    "image_name": "2467.jpg",
+    "question": "tiệm ming beauty đang tuyển đụng gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.4711,
+      "image_width": 784,
+      "image_height": 470,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 7150,
+    "image_name": "2471.jpg",
+    "question": "cửa hàng nội thất đà nẵng có địa chỉ ở đâu ?",
+    "stratum": {
+      "question_type": "where",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 3.1698,
+      "image_width": 1024,
+      "image_height": 768,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 7268,
+    "image_name": "2509.jpg",
+    "question": "số điện thoại để liên hệ tiệm bánh mì này là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.555,
+      "image_width": 4000,
+      "image_height": 3000,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 734,
+    "image_name": "251.jpg",
+    "question": "ảnh này được lấy nguồn t ừ đâu ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 2.5809,
+      "image_width": 512,
+      "image_height": 378,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 7274,
+    "image_name": "2511.jpg",
+    "question": "tấm bảng xanh dương nói đên khu gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 11.0861,
+      "image_width": 631,
+      "image_height": 384,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 7396,
+    "image_name": "2542.jpg",
+    "question": "tấm bản màu đỏ góc trái bức hình có nội dung gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 1.9774,
+      "image_width": 1172,
+      "image_height": 1156,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 7452,
+    "image_name": "2558.jpg",
+    "question": "bảng tên này là của nhà máy gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 2.1975,
+      "image_width": 720,
+      "image_height": 540,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 7485,
+    "image_name": "2569.jpg",
+    "question": "món hàng kế bên bình rượu nắp vàng là hoa gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.4301,
+      "image_width": 1024,
+      "image_height": 683,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 7679,
+    "image_name": "2638.jpg",
+    "question": "nơi trong bức hình là đâu ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.5762,
+      "image_width": 259,
+      "image_height": 194,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 7717,
+    "image_name": "2649.jpg",
+    "question": "08 . 37205468 là gì của công ty này ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.2132,
+      "image_width": 989,
+      "image_height": 564,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 7827,
+    "image_name": "2685.jpg",
+    "question": "những người đang ngồi ở trong ảnh đang tham gia sự kiện gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.3935,
+      "image_width": 660,
+      "image_height": 439,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 7844,
+    "image_name": "2689.jpg",
+    "question": "các đối tượng ở trên bảng màu đỏ phải thực hiện điều gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 14.7239,
+      "image_width": 1024,
+      "image_height": 663,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 7891,
+    "image_name": "2702.jpg",
+    "question": "cuốn sách mãi mãi tuổi đôi mươi là phiên bản như thế nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.2262,
+      "image_width": 3024,
+      "image_height": 4032,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 7903,
+    "image_name": "2706.jpg",
+    "question": "ở đồng cỏ hoa có yêu cầu gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.4135,
+      "image_width": 1080,
+      "image_height": 1080,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 7909,
+    "image_name": "2709.jpg",
+    "question": "tấm ảnh này được sở hữu bởi tổ chức nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 3.2009,
+      "image_width": 620,
+      "image_height": 414,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 7986,
+    "image_name": "2733.jpg",
+    "question": "giá của chảo điện của no brand là bao nhiêu ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.4864,
+      "image_width": 1500,
+      "image_height": 1125,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8192,
+    "image_name": "2790.jpg",
+    "question": "số điện thoại liên lạc cho chuỗi cửa hàng ki - ốt trà là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.2443,
+      "image_width": 3024,
+      "image_height": 4032,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8228,
+    "image_name": "2798.jpg",
+    "question": "chỗ người đàn ông giơ tấm bảng có bán những món gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 6.0173,
+      "image_width": 460,
+      "image_height": 306,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8260,
+    "image_name": "2807.jpg",
+    "question": "vinmart scan & go là tiện ích của đơn vị nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.4672,
+      "image_width": 900,
+      "image_height": 900,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8319,
+    "image_name": "2827.jpg",
+    "question": "cửa tiệm quỳnh là của tiệm như thế nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.5238,
+      "image_width": 450,
+      "image_height": 283,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8363,
+    "image_name": "2841.jpg",
+    "question": "8m là độ dài cái gì của cầu lòng tong ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 2.4706,
+      "image_width": 500,
+      "image_height": 357,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8368,
+    "image_name": "2843.jpg",
+    "question": "buổi lễ ở trong ảnh được diễn ra vào năm nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.1941,
+      "image_width": 2805,
+      "image_height": 1778,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8383,
+    "image_name": "2847.jpg",
+    "question": "bảng hiệu ở góc trên bên phải để tên là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 8.0969,
+      "image_width": 1920,
+      "image_height": 1440,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8437,
+    "image_name": "2863.jpg",
+    "question": "cửa hàng có bảng hiệu màu đỏ bên phải đường có tên là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 4.3911,
+      "image_width": 665,
+      "image_height": 443,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8472,
+    "image_name": "2874.jpg",
+    "question": "tấm áp phích này được tạo ra bởi khoa nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 1.8436,
+      "image_width": 383,
+      "image_height": 131,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8477,
+    "image_name": "2876.jpg",
+    "question": "cá thu cắt khúc có giá tại đây là bao nhiêu ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.6872,
+      "image_width": 1600,
+      "image_height": 1200,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8559,
+    "image_name": "2905.jpg",
+    "question": "việc làm ở đây làm vào giờ nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.0456,
+      "image_width": 640,
+      "image_height": 360,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8563,
+    "image_name": "2907.jpg",
+    "question": "khách sạn mày trắng có số nhà là bao nhiêu ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.0583,
+      "image_width": 1000,
+      "image_height": 700,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8610,
+    "image_name": "2927.jpg",
+    "question": "kênh này có tên là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 22.3011,
+      "image_width": 176,
+      "image_height": 176,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8679,
+    "image_name": "2954.jpg",
+    "question": "cái gì gắn kết mọi nhà ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 5.4894,
+      "image_width": 900,
+      "image_height": 600,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 867,
+    "image_name": "296.jpg",
+    "question": "món bún quậy là đặc sản ở đâu ?",
+    "stratum": {
+      "question_type": "where",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 4.0589,
+      "image_width": 900,
+      "image_height": 600,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8705,
+    "image_name": "2965.jpg",
+    "question": "chương trình này do ai tổ chức ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 2.7352,
+      "image_width": 500,
+      "image_height": 281,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8780,
+    "image_name": "2991.jpg",
+    "question": "ở đây có bán hủ tíu gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.1671,
+      "image_width": 960,
+      "image_height": 720,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8787,
+    "image_name": "2994.jpg",
+    "question": "nội dung bức hình là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 4.1667,
+      "image_width": 240,
+      "image_height": 200,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8832,
+    "image_name": "3005.jpg",
+    "question": "bức hình cho ta biết gửi hàng đi canada tại đâu ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 4.0365,
+      "image_width": 1000,
+      "image_height": 1000,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8846,
+    "image_name": "3010.jpg",
+    "question": "trên mái che màu đỏ có chữ gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 2.4298,
+      "image_width": 2000,
+      "image_height": 1333,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 8942,
+    "image_name": "3037.jpg",
+    "question": "khẩu hiệu bán thuốc ở đây như thế nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 4.3133,
+      "image_width": 3196,
+      "image_height": 2397,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 9054,
+    "image_name": "3068.jpg",
+    "question": "yêu cầu trên bảng màu trắng dịch sàng tiếng anh là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.892,
+      "image_width": 1080,
+      "image_height": 1080,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 9064,
+    "image_name": "3071.jpg",
+    "question": "bức hình này được lấy nguồn từ đâu ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.2292,
+      "image_width": 600,
+      "image_height": 400,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 925,
+    "image_name": "311.jpg",
+    "question": "khi nào phượng và hải cùng nhau cất tiếng hót líu lo ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 15.743,
+      "image_width": 650,
+      "image_height": 558,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 9330,
+    "image_name": "3146.jpg",
+    "question": "cửa hàng này kinh doanh dịch vụ gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.81,
+      "image_width": 600,
+      "image_height": 400,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 9377,
+    "image_name": "3160.jpg",
+    "question": "nhà thuốc này có tên là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 13.4949,
+      "image_width": 500,
+      "image_height": 350,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 9458,
+    "image_name": "3183.jpg",
+    "question": "gel rửa tay khô giảm giá còn bao nhiêu tiền ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.528,
+      "image_width": 2000,
+      "image_height": 1459,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 948,
+    "image_name": "319.jpg",
+    "question": "thua cả thế giới nhưng thắng ai ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 3.6363,
+      "image_width": 960,
+      "image_height": 1200,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 9518,
+    "image_name": "3202.jpg",
+    "question": "để truy xuất nguồn gốc rau muống thì cần làm gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.2668,
+      "image_width": 608,
+      "image_height": 349,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 9569,
+    "image_name": "3219.jpg",
+    "question": "đoan tncs này thuộc huyện nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.7497,
+      "image_width": 384,
+      "image_height": 512,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 9645,
+    "image_name": "3247.jpg",
+    "question": "quán cơm gà này có tên là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 39.6716,
+      "image_width": 700,
+      "image_height": 348,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 9750,
+    "image_name": "3283.jpg",
+    "question": "địa chỉ của cửa hàng này là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 1.8181,
+      "image_width": 384,
+      "image_height": 596,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 9756,
+    "image_name": "3285.jpg",
+    "question": "hình ảnh được chụp vào năm nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 4.9008,
+      "image_width": 300,
+      "image_height": 168,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 9761,
+    "image_name": "3287.jpg",
+    "question": "ngoài cắt tóc ra quán này còn kinh doanh dịch vụ gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 2.9032,
+      "image_width": 680,
+      "image_height": 682,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 9769,
+    "image_name": "3291.jpg",
+    "question": "quán này ở tỉnh nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 4.2884,
+      "image_width": 1440,
+      "image_height": 1440,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 9885,
+    "image_name": "3321.jpg",
+    "question": "chiếc xe cấp cứu mang số hiệu bao nhiêu ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.3578,
+      "image_width": 684,
+      "image_height": 425,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 9943,
+    "image_name": "3335.jpg",
+    "question": "0909 003 178 là số điện thoại của ai ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 1.8337,
+      "image_width": 1230,
+      "image_height": 1229,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 10047,
+    "image_name": "3369.jpg",
+    "question": "khu vực có bảng màu vàng bán gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.5267,
+      "image_width": 900,
+      "image_height": 675,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 10066,
+    "image_name": "3375.jpg",
+    "question": "bức hình được lấy từ nguồn nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.7121,
+      "image_width": 700,
+      "image_height": 525,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 10080,
+    "image_name": "3378.jpg",
+    "question": "năm của bức hình quảng cáo này được tạo ra là năm nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.0306,
+      "image_width": 780,
+      "image_height": 780,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 1008,
+    "image_name": "341.jpg",
+    "question": "chiếc thuyền đã làm điều gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 6.2714,
+      "image_width": 1080,
+      "image_height": 1080,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 10206,
+    "image_name": "3414.jpg",
+    "question": "nội dung được ghi bên trên bức hình xưa cũ này là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.472,
+      "image_width": 900,
+      "image_height": 500,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 10216,
+    "image_name": "3417.jpg",
+    "question": "ở đây chuyên sỉ và lẻ những mặt hàng gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 7.7254,
+      "image_width": 1280,
+      "image_height": 960,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 10240,
+    "image_name": "3426.jpg",
+    "question": "tên của cửa tiệm bên phải đại lý xổ số miền bắc là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.3015,
+      "image_width": 1024,
+      "image_height": 996,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 10360,
+    "image_name": "3465.jpg",
+    "question": "nơi trong bức hình là đâu ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.8155,
+      "image_width": 680,
+      "image_height": 418,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 10399,
+    "image_name": "3479.jpg",
+    "question": "vườn ươm trong hình có tên là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 5.8365,
+      "image_width": 736,
+      "image_height": 552,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 10414,
+    "image_name": "3484.jpg",
+    "question": "sau tấm bảng lối vào chỉ tới đâu ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.5306,
+      "image_width": 770,
+      "image_height": 514,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 10421,
+    "image_name": "3486.jpg",
+    "question": "số điện thoại có trog hình là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 1.9583,
+      "image_width": 600,
+      "image_height": 800,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 1030,
+    "image_name": "352.jpg",
+    "question": "2019 như thế nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 3.4514,
+      "image_width": 828,
+      "image_height": 859,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 10567,
+    "image_name": "3536.jpg",
+    "question": "chiếc xe máy là của thương hiệu nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.6561,
+      "image_width": 960,
+      "image_height": 1280,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 10618,
+    "image_name": "3554.jpg",
+    "question": "bức hình lấy nguồn từ đâu ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 2.6362,
+      "image_width": 720,
+      "image_height": 510,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 10726,
+    "image_name": "3591.jpg",
+    "question": "dàn hoa chúc mừng cho long van group là do ai tặng ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.0145,
+      "image_width": 1080,
+      "image_height": 810,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 1051,
+    "image_name": "362.jpg",
+    "question": "cậu ta sẽ là người đứng đầu ở đâu ?",
+    "stratum": {
+      "question_type": "where",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 4.0594,
+      "image_width": 1386,
+      "image_height": 1732,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 10834,
+    "image_name": "3627.jpg",
+    "question": "địa chỉ trang web của công ty ldg là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 4.0334,
+      "image_width": 418,
+      "image_height": 121,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 10835,
+    "image_name": "3628.jpg",
+    "question": "bên trái tiệm karaoke là nơi tên là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.0393,
+      "image_width": 672,
+      "image_height": 448,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 1057,
+    "image_name": "365.jpg",
+    "question": "cậu bé nói gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.1413,
+      "image_width": 500,
+      "image_height": 375,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 10927,
+    "image_name": "3656.jpg",
+    "question": "sơ đồ ở trong ảnh là sơ đồ gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 4.5695,
+      "image_width": 1000,
+      "image_height": 1000,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 10963,
+    "image_name": "3673.jpg",
+    "question": "cửa hàng kim huyền chuyên thứ gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 5.2798,
+      "image_width": 600,
+      "image_height": 408,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 10974,
+    "image_name": "3678.jpg",
+    "question": "số điện thoại liên lạc cho mr . điệp là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.8921,
+      "image_width": 1280,
+      "image_height": 960,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 11143,
+    "image_name": "3748.jpg",
+    "question": "số hotline của đơn vị camera24h là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.8927,
+      "image_width": 960,
+      "image_height": 540,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 11170,
+    "image_name": "3758.jpg",
+    "question": "công ty đồng xuân lộc thuộc về tập đoàn nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 2.0544,
+      "image_width": 512,
+      "image_height": 351,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 11216,
+    "image_name": "3776.jpg",
+    "question": "địa chỉ được ghi trong tấm ảnh là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 80.7253,
+      "image_width": 974,
+      "image_height": 68,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 11257,
+    "image_name": "3788.jpg",
+    "question": "thắng trôi có đặc sản là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 2.9498,
+      "image_width": 660,
+      "image_height": 429,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 141,
+    "image_name": "38.jpg",
+    "question": "số điện thoại nơi này là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.8252,
+      "image_width": 2048,
+      "image_height": 1152,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 11337,
+    "image_name": "3812.jpg",
+    "question": "ai phát hàng cuốn sách này ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.2188,
+      "image_width": 3024,
+      "image_height": 4032,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 11361,
+    "image_name": "3821.jpg",
+    "question": "ở đây là lời chúc gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 5.2052,
+      "image_width": 666,
+      "image_height": 375,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 11441,
+    "image_name": "3847.jpg",
+    "question": "ở đây cấm làm gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.9576,
+      "image_width": 880,
+      "image_height": 550,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 11529,
+    "image_name": "3873.jpg",
+    "question": "chùa này có tên là gì vậy ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 5.2143,
+      "image_width": 640,
+      "image_height": 428,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 11549,
+    "image_name": "3878.jpg",
+    "question": "số điện thoại của tường vi là bao nhiêu ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.1103,
+      "image_width": 1004,
+      "image_height": 669,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 11555,
+    "image_name": "3880.jpg",
+    "question": "ai là nhà xuất bản phát hành cuốn sách này ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.4351,
+      "image_width": 3024,
+      "image_height": 4032,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 11585,
+    "image_name": "3887.jpg",
+    "question": "trên cửa của cửa hàng có chữ gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.1581,
+      "image_width": 800,
+      "image_height": 800,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 11590,
+    "image_name": "3889.jpg",
+    "question": "bộ ngoại giao thuộc quyền quản lý của ai ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.4307,
+      "image_width": 1000,
+      "image_height": 664,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 11593,
+    "image_name": "3891.jpg",
+    "question": "slogan của siêu thị là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.5218,
+      "image_width": 1110,
+      "image_height": 610,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 1121,
+    "image_name": "390.jpg",
+    "question": "gương ở đâu ?",
+    "stratum": {
+      "question_type": "where",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 7.6067,
+      "image_width": 600,
+      "image_height": 450,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 11618,
+    "image_name": "3902.jpg",
+    "question": "nhà thuốc này tên là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 13.3211,
+      "image_width": 1022,
+      "image_height": 693,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 11623,
+    "image_name": "3904.jpg",
+    "question": "tấm hình bên trái thuộc công ty nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 7.697,
+      "image_width": 600,
+      "image_height": 176,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 1229,
+    "image_name": "427.jpg",
+    "question": "trang web của htuti là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.1402,
+      "image_width": 450,
+      "image_height": 313,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 1266,
+    "image_name": "443.jpg",
+    "question": "bé gái đang nói điều gì với bé trai ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 5.4239,
+      "image_width": 550,
+      "image_height": 493,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 1393,
+    "image_name": "484.jpg",
+    "question": "vì sao nhân vật trong hình dọa báo công an ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 5.5837,
+      "image_width": 900,
+      "image_height": 603,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 1428,
+    "image_name": "496.jpg",
+    "question": "chàng trai nói gì với cô gái ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 13.4757,
+      "image_width": 1024,
+      "image_height": 683,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 1482,
+    "image_name": "511.jpg",
+    "question": "chữ màu đỏ trong hình là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 10.7081,
+      "image_width": 960,
+      "image_height": 731,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 1488,
+    "image_name": "514.jpg",
+    "question": "gộp 2 cái tết làm 1 là như thế nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 2.8804,
+      "image_width": 600,
+      "image_height": 574,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 1500,
+    "image_name": "518.jpg",
+    "question": "chàng trai chỉ làm sai mấy câi ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 5.6278,
+      "image_width": 540,
+      "image_height": 495,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 1582,
+    "image_name": "550.jpg",
+    "question": "chữ trong hình là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 6.0987,
+      "image_width": 550,
+      "image_height": 304,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 245,
+    "image_name": "68.jpg",
+    "question": "đổi máy mới trong vòng bao nhiêu ngày ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.8504,
+      "image_width": 1280,
+      "image_height": 960,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 1829,
+    "image_name": "693.jpg",
+    "question": "đây là hình ảnh gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 51.2019,
+      "image_width": 750,
+      "image_height": 416,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 1853,
+    "image_name": "709.jpg",
+    "question": "người đàn ông đang ví von người phụ nữ xốc vác như gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 2.4948,
+      "image_width": 1024,
+      "image_height": 589,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 1863,
+    "image_name": "712.jpg",
+    "question": "khi nào thì tạn mới yêu người phụ nữ ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 4.8574,
+      "image_width": 600,
+      "image_height": 450,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 1949,
+    "image_name": "746.jpg",
+    "question": "con chó trắng có nguồn gốc từ đâu ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.723,
+      "image_width": 450,
+      "image_height": 300,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 1968,
+    "image_name": "755.jpg",
+    "question": "hình ảnh hai người ở dưới là khi nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 5.1276,
+      "image_width": 496,
+      "image_height": 612,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 271,
+    "image_name": "77.jpg",
+    "question": "số điện thoại của quán là gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.3545,
+      "image_width": 1280,
+      "image_height": 960,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 2008,
+    "image_name": "779.jpg",
+    "question": "rô nói gì với si ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 4.3044,
+      "image_width": 600,
+      "image_height": 600,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 2014,
+    "image_name": "783.jpg",
+    "question": "người này muốn nói điều gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 16.3694,
+      "image_width": 718,
+      "image_height": 663,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 2042,
+    "image_name": "797.jpg",
+    "question": "dòng chữ phía dưới biểu tường mặt người là tên ai ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 4.9003,
+      "image_width": 3024,
+      "image_height": 4032,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 2082,
+    "image_name": "804.jpg",
+    "question": "hình tròn xanh trên thùng bánh choco - pie có chứ gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.9059,
+      "image_width": 1000,
+      "image_height": 750,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 2103,
+    "image_name": "811.jpg",
+    "question": "siêu thị bán đùi ếch tươi giá bao nhiêu ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.4091,
+      "image_width": 1600,
+      "image_height": 1200,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 2225,
+    "image_name": "847.jpg",
+    "question": "khu du lịch sinh thái này phục vụ khách như thế nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.7939,
+      "image_width": 958,
+      "image_height": 499,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 2258,
+    "image_name": "854.jpg",
+    "question": "siêu thị bán nho mỹ giá bao nhiêu ?",
+    "stratum": {
+      "question_type": "number_count",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.0305,
+      "image_width": 1378,
+      "image_height": 996,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 2297,
+    "image_name": "869.jpg",
+    "question": "dòng chữ trên tấm bảng nói về đâu ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q3_large",
+      "bbox_area_pct": 29.0759,
+      "image_width": 390,
+      "image_height": 149,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 2352,
+    "image_name": "885.jpg",
+    "question": "kế bên nhà hàng là quán gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 0.6669,
+      "image_width": 1400,
+      "image_height": 768,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 2398,
+    "image_name": "898.jpg",
+    "question": "tiệm cháo việt soup nói không với thứ gì ?",
+    "stratum": {
+      "question_type": "other",
+      "bbox_area_bucket": "Q1_small",
+      "bbox_area_pct": 1.0648,
+      "image_width": 720,
+      "image_height": 960,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 2546,
+    "image_name": "952.jpg",
+    "question": "cửa hàng này tên gì ?",
+    "stratum": {
+      "question_type": "what_name",
+      "bbox_area_bucket": "Q0_tiny",
+      "bbox_area_pct": 0.3987,
+      "image_width": 800,
+      "image_height": 533,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  },
+  {
+    "question_id": 2653,
+    "image_name": "991.jpg",
+    "question": "những noi này review bởi trang web nào ?",
+    "stratum": {
+      "question_type": "which_who",
+      "bbox_area_bucket": "Q2_medium",
+      "bbox_area_pct": 2.5773,
+      "image_width": 700,
+      "image_height": 366,
+      "seed": 42
+    },
+    "source_dataset_sha256": "6B5854C940FD6412AEB2C837126EDD5467799637E7E3EEB86172ADC3CFD7BEE9"
+  }
+]
