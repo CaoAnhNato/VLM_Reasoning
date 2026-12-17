@@ -517,6 +517,7 @@ class RelFoveaAdapter(Protocol):
         image: Image.Image,
         question: str,
         generic_prompt: str = GENERIC_PROMPT,
+        use_relative_attention: bool = True,
     ) -> AttentionResult: ...
 
     def generate_view(
@@ -935,27 +936,32 @@ class VinternAdapter:
         image: Image.Image,
         question: str,
         generic_prompt: str = GENERIC_PROMPT,
+        use_relative_attention: bool = True,
     ) -> AttentionResult:
         rgb = image.convert("RGB") if image.mode != "RGB" else image
         gen_key = (_make_image_key(rgb), str(self.model_name), str(generic_prompt))
-        cached_gen = self._a_gen_cache.get(gen_key)
+        cached_gen = self._a_gen_cache.get(gen_key) if use_relative_attention else None
+        a_gen_maps: Optional[Dict[int, torch.Tensor]] = None
 
         try:
             a_q_maps, grid_shape = self._extract_single_prompt_attention(rgb, question)
-            if cached_gen is not None:
-                a_gen_maps, gen_grid_shape = cached_gen
-                if gen_grid_shape != grid_shape:
-                    cached_gen = None
-            if cached_gen is None:
-                a_gen_maps, _ = self._extract_single_prompt_attention(rgb, generic_prompt)
-                self._a_gen_cache.put(gen_key, (a_gen_maps, grid_shape))
+            if use_relative_attention:
+                if cached_gen is not None:
+                    a_gen_maps, gen_grid_shape = cached_gen
+                    if gen_grid_shape != grid_shape:
+                        cached_gen = None
+                        a_gen_maps = None
+                if cached_gen is None:
+                    a_gen_maps, _ = self._extract_single_prompt_attention(rgb, generic_prompt)
+                    self._a_gen_cache.put(gen_key, (a_gen_maps, grid_shape))
         except Exception as err:
             if not _is_oom_error(err):
                 raise
             self.clear_cache()
             a_q_maps, grid_shape = self._extract_single_prompt_attention(rgb, question)
-            a_gen_maps, _ = self._extract_single_prompt_attention(rgb, generic_prompt)
-            self._a_gen_cache.put(gen_key, (a_gen_maps, grid_shape))
+            if use_relative_attention:
+                a_gen_maps, _ = self._extract_single_prompt_attention(rgb, generic_prompt)
+                self._a_gen_cache.put(gen_key, (a_gen_maps, grid_shape))
 
         return compute_rel_attention_map(
             a_q_by_layer=a_q_maps,
@@ -963,6 +969,7 @@ class VinternAdapter:
             image_size=rgb.size,
             grid_shape=grid_shape,
             middle_layers=self._middle_band_layers,
+            use_relative_attention=use_relative_attention,
         )
 
     def _get_or_prefill_prefix(
@@ -1625,27 +1632,32 @@ class HFVLMAdapter:
         image: Image.Image,
         question: str,
         generic_prompt: str = GENERIC_PROMPT,
+        use_relative_attention: bool = True,
     ) -> AttentionResult:
         rgb = image.convert("RGB") if image.mode != "RGB" else image
         gen_key = (_make_image_key(rgb), str(self.model_name), str(generic_prompt))
-        cached_gen = self._a_gen_cache.get(gen_key)
+        cached_gen = self._a_gen_cache.get(gen_key) if use_relative_attention else None
+        a_gen_maps: Optional[Dict[int, torch.Tensor]] = None
 
         try:
             a_q_maps, grid_shape = self._extract_single_prompt_attention(rgb, question)
-            if cached_gen is not None:
-                a_gen_maps, gen_grid_shape = cached_gen
-                if gen_grid_shape != grid_shape:
-                    cached_gen = None
-            if cached_gen is None:
-                a_gen_maps, _ = self._extract_single_prompt_attention(rgb, generic_prompt)
-                self._a_gen_cache.put(gen_key, (a_gen_maps, grid_shape))
+            if use_relative_attention:
+                if cached_gen is not None:
+                    a_gen_maps, gen_grid_shape = cached_gen
+                    if gen_grid_shape != grid_shape:
+                        cached_gen = None
+                        a_gen_maps = None
+                if cached_gen is None:
+                    a_gen_maps, _ = self._extract_single_prompt_attention(rgb, generic_prompt)
+                    self._a_gen_cache.put(gen_key, (a_gen_maps, grid_shape))
         except Exception as err:
             if not _is_oom_error(err):
                 raise
             self.clear_cache()
             a_q_maps, grid_shape = self._extract_single_prompt_attention(rgb, question)
-            a_gen_maps, _ = self._extract_single_prompt_attention(rgb, generic_prompt)
-            self._a_gen_cache.put(gen_key, (a_gen_maps, grid_shape))
+            if use_relative_attention:
+                a_gen_maps, _ = self._extract_single_prompt_attention(rgb, generic_prompt)
+                self._a_gen_cache.put(gen_key, (a_gen_maps, grid_shape))
 
         return compute_rel_attention_map(
             a_q_by_layer=a_q_maps,
@@ -1653,6 +1665,7 @@ class HFVLMAdapter:
             image_size=rgb.size,
             grid_shape=grid_shape,
             middle_layers=self._middle_band_layers,
+            use_relative_attention=use_relative_attention,
         )
 
     def _get_or_prefill_prefix(
@@ -1948,6 +1961,7 @@ class MockRelFoveaAdapter:
         image: Image.Image,
         question: str,
         generic_prompt: str = GENERIC_PROMPT,
+        use_relative_attention: bool = True,
     ) -> AttentionResult:
         rgb = image.convert("RGB") if image.mode != "RGB" else image
         self.calls.append(("extract_rel_attention", rgb.size))
@@ -1977,10 +1991,11 @@ class MockRelFoveaAdapter:
 
         return compute_rel_attention_map(
             a_q_by_layer=a_q,
-            a_gen_by_layer=a_gen,
+            a_gen_by_layer=a_gen if use_relative_attention else None,
             image_size=rgb.size,
             grid_shape=self.grid_size,
             middle_layers=self.middle_layers,
+            use_relative_attention=use_relative_attention,
         )
 
     def generate_view(

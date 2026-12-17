@@ -5,7 +5,7 @@ Configuration & model-architecture registry for R-FOVEA (`experiments/rel_fovea/
 Enforces strictly <= 4 tunable method hyperparameters:
   1. tau_sal   : (0.0, 1.0) Min-max normalized saliency threshold for R_1, R_2
   2. p_ctx     : [0.0, 1.0] Context padding ratio around R_k -> R_tilde_k
-  3. lambda_cf : [0.0, 5.0] Matched-geometry counterfactual causal-lift weight
+  3. lambda_cf : [0.0, 5.0] Visual-CD decoding & static focus-view prior exp(lambda_cf) (and opt-in CF lift)
   4. tau_len   : [0.0, 2.0] Token-length normalization exponent |h|^{-tau_len}
 """
 
@@ -29,7 +29,7 @@ class RelFoveaConfig:
     # === Strictly 4 Tunable Method Hyperparameters ===
     tau_sal: float = 0.25     # (0.0, 1.0) Min-max normalized saliency threshold for R_1, R_2
     p_ctx: float = 0.60       # [0.0, 1.0] Context padding ratio around R_k -> R_tilde_k
-    lambda_cf: float = 0.35   # [0.0, 5.0] Matched-geometry counterfactual causal-lift weight
+    lambda_cf: float = 0.35   # [0.0, 5.0] Visual-CD weight & static focus-view prior exp(lambda_cf)
     tau_len: float = 0.15     # [0.0, 2.0] Token-length normalization exponent |h|^{-tau_len}
 
     # === Non-Tunable Runtime / Architecture / Ablation Options ===
@@ -39,6 +39,11 @@ class RelFoveaConfig:
     split: str = "holdout_140"            # {"tune_60", "holdout_140", "dev_200", "full"}
     output_dir: str = "results/rel_fovea"
     max_new_tokens: int = 48              # Fixed decoding cap (>= 1)
+    enable_rel_attention: bool = True     # Stage 1: A_q / (A_gen + 1e-6) vs raw A_q
+    enable_secondary_region: bool = True  # Stage 1-2: disjoint secondary region R_2
+    enable_joint_multiview: bool = True   # Stage 2: [V_0 + V_crop] joint multiview
+    enable_visual_cd: bool = True         # Stage 2: Mean-RGB Visual-CD on concise
+    enable_cf_proof: bool = False         # Stage 3 (v14 default False): opt-in blurred-ROI CF gate & lift
 
     def __post_init__(self) -> None:
         if isinstance(self.tau_sal, bool):
@@ -83,6 +88,17 @@ class RelFoveaConfig:
         max_tok = int(self.max_new_tokens)
         if max_tok < 1:
             raise ValueError(f"max_new_tokens must be >= 1, got {max_tok}")
+
+        for flag_name in (
+            "enable_rel_attention",
+            "enable_secondary_region",
+            "enable_joint_multiview",
+            "enable_visual_cd",
+            "enable_cf_proof",
+        ):
+            flag_val = getattr(self, flag_name)
+            if not isinstance(flag_val, bool):
+                raise ValueError(f"{flag_name} must be a bool, got {flag_val!r}")
 
         object.__setattr__(self, "tau_sal", tau_s)
         object.__setattr__(self, "p_ctx", p_c)

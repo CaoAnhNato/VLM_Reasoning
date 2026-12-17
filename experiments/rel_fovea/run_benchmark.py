@@ -1254,6 +1254,18 @@ def run_multiprocess_coordinator(args: argparse.Namespace, cfg: RelFoveaConfig) 
             cmd.append("--no-resume")
         if args.mock:
             cmd.append("--mock")
+        if args.no_rel_att:
+            cmd.append("--no-rel-att")
+        if args.no_r2:
+            cmd.append("--no-r2")
+        if args.no_joint_multiview:
+            cmd.append("--no-joint-multiview")
+        if args.no_visual_cd:
+            cmd.append("--no-visual-cd")
+        if bool(cfg.enable_cf_proof):
+            cmd.append("--enable-cf-proof")
+        if bool(args.no_cf_proof):
+            cmd.append("--no-cf-proof")
 
         env = os.environ.copy()
         env["KMP_DUPLICATE_LIB_OK"] = "TRUE"
@@ -1333,6 +1345,18 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--overwrite", action="store_true")
     parser.add_argument("--mock", action="store_true")
     parser.add_argument("--aggregate", action="store_true")
+    parser.add_argument("--no-rel-att", dest="no_rel_att", action="store_true", help="Ablation: disable A_q/A_gen relative attention.")
+    parser.add_argument("--no-r2", dest="no_r2", action="store_true", help="Ablation: disable secondary disjoint region R_2.")
+    parser.add_argument("--no-joint-multiview", dest="no_joint_multiview", action="store_true", help="Ablation: disable joint [V_0 + V_crop] multiview.")
+    parser.add_argument("--no-visual-cd", dest="no_visual_cd", action="store_true", help="Ablation: disable Mean-RGB Visual-CD decoding.")
+    parser.add_argument(
+        "--enable-cf-proof",
+        dest="enable_cf_proof",
+        action="store_true",
+        default=False,
+        help="Opt-in: enable Blurred-ROI counterfactual miss gate (v14 defaults to False).",
+    )
+    parser.add_argument("--no-cf-proof", dest="no_cf_proof", action="store_true", help="Backward-compatible flag: force-disable Blurred-ROI counterfactual gate.")
     return parser
 
 
@@ -1363,6 +1387,11 @@ def _build_config_from_args(args: argparse.Namespace) -> RelFoveaConfig:
         split=split_name,
         output_dir=str(args.output_dir),
         max_new_tokens=int(args.max_new_tokens),
+        enable_rel_attention=not bool(args.no_rel_att),
+        enable_secondary_region=not bool(args.no_r2),
+        enable_joint_multiview=not bool(args.no_joint_multiview),
+        enable_visual_cd=not bool(args.no_visual_cd),
+        enable_cf_proof=bool(args.enable_cf_proof) and not bool(args.no_cf_proof),
     )
 
 

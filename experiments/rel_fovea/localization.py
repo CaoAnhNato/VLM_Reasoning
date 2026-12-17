@@ -961,25 +961,31 @@ def validate_captured_attention_maps(
 
 def compute_rel_attention_map(
     a_q_by_layer: Mapping[int, torch.Tensor],
-    a_gen_by_layer: Mapping[int, torch.Tensor],
+    a_gen_by_layer: Optional[Mapping[int, torch.Tensor]],
     image_size: Tuple[int, int],
     grid_shape: Tuple[int, int],
     middle_layers: Optional[Sequence[int]] = None,
+    use_relative_attention: bool = True,
 ) -> AttentionResult:
     """
-    Compute `Rel-Att` = `A_q / (A_gen + 1e-6)` with parameter-free spatial entropy head weights
-    `w_{l,h} = max(0, log N_v - H(R_{l,h}))`, 3x3 Gaussian smoothing, and min-max normalization onto `[0, 1]`.
+    Compute `Rel-Att` = `A_q / (A_gen + 1e-6)` (or raw `A_q` when `use_relative_attention=False`)
+    with parameter-free spatial entropy head weights `w_{l,h} = max(0, log N_v - H(R_{l,h}))`,
+    3x3 Gaussian smoothing, and min-max normalization onto `[0, 1]`.
     """
     if middle_layers is not None:
         layers_used = [int(l) for l in middle_layers]
-    else:
+    elif use_relative_attention and a_gen_by_layer is not None:
         layers_used = sorted(set(int(k) for k in a_q_by_layer.keys()) & set(int(k) for k in a_gen_by_layer.keys()))
+    else:
+        layers_used = sorted(int(k) for k in a_q_by_layer.keys())
     if not layers_used:
         raise RuntimeError("No middle-band layers available for Rel-Att computation")
 
     for l_idx in layers_used:
-        if l_idx not in a_q_by_layer or l_idx not in a_gen_by_layer:
-            raise RuntimeError(f"Layer {l_idx} missing from a_q_by_layer or a_gen_by_layer")
+        if l_idx not in a_q_by_layer:
+            raise RuntimeError(f"Layer {l_idx} missing from a_q_by_layer")
+        if use_relative_attention and (a_gen_by_layer is None or l_idx not in a_gen_by_layer):
+            raise RuntimeError(f"Layer {l_idx} missing from a_gen_by_layer")
 
     h_g, w_g = int(grid_shape[0]), int(grid_shape[1])
     n_v = max(1, h_g * w_g)
@@ -995,14 +1001,21 @@ def compute_rel_attention_map(
 
     for l_idx in layers_used:
         aq = a_q_by_layer[l_idx].detach().float().cpu()
-        ag = a_gen_by_layer[l_idx].detach().float().cpu()
-        if aq.shape != ag.shape or aq.dim() != 3 or aq.shape[1:] != (h_g, w_g):
+        if aq.dim() != 3 or aq.shape[1:] != (h_g, w_g):
             raise RuntimeError(
-                f"Shape mismatch at layer {l_idx}: A_q={tuple(aq.shape)}, A_gen={tuple(ag.shape)}, "
-                f"expected (*, {h_g}, {w_g})"
+                f"Shape mismatch at layer {l_idx}: A_q={tuple(aq.shape)}, expected (*, {h_g}, {w_g})"
             )
-
-        rel = aq / (ag + 1e-6)
+        if use_relative_attention:
+            assert a_gen_by_layer is not None
+            ag = a_gen_by_layer[l_idx].detach().float().cpu()
+            if aq.shape != ag.shape:
+                raise RuntimeError(
+                    f"Shape mismatch at layer {l_idx}: A_q={tuple(aq.shape)}, A_gen={tuple(ag.shape)}, "
+                    f"expected (*, {h_g}, {w_g})"
+                )
+            rel = aq / (ag + 1e-6)
+        else:
+            rel = aq
         num_heads = int(rel.shape[0])
         for h_idx in range(num_heads):
             total_heads += 1

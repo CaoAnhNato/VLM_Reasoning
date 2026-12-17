@@ -1,0 +1,462 @@
+{
+  "version": "v14",
+  "gpu_ablation_runs": [
+    {
+      "key": "full",
+      "label": "FoveaProof v14 (Đầy đủ)",
+      "stage": "Full",
+      "samples": 1222,
+      "mean_recall_pct": 79.81,
+      "hit_recall_05_pct": 80.2,
+      "multi_box_hit_pct": 80.28,
+      "f1_verified_pct": 73.85,
+      "substring_verified_pct": 65.71,
+      "composite_pct": 69.78,
+      "em_verified_pct": 52.29,
+      "anls_verified_pct": 68.74,
+      "vqa_verified_pct": 52.13,
+      "f1_gt_pct": 70.83,
+      "substring_gt_pct": 61.05,
+      "em_gt_pct": 47.3,
+      "anls_gt_pct": 66.99,
+      "gate_active_rate_pct": 0.0,
+      "secondary_region_rate_pct": 17.27,
+      "avg_latency_s": 9.671,
+      "total_time_s": 2130.694,
+      "peak_vram_allocated_gb": 14.783,
+      "delta_f1_pct": 0.0,
+      "delta_em_pct": 0.0,
+      "delta_comp_pct": 0.0
+    },
+    {
+      "key": "A1_no_rel_att",
+      "label": "Bỏ Rel-Att (chỉ dùng A_q)",
+      "stage": "Stage 1",
+      "samples": 1222,
+      "mean_recall_pct": 74.86,
+      "hit_recall_05_pct": 75.7,
+      "multi_box_hit_pct": 76.02,
+      "f1_verified_pct": 72.8,
+      "substring_verified_pct": 64.4,
+      "composite_pct": 68.6,
+      "em_verified_pct": 50.9,
+      "anls_verified_pct": 67.69,
+      "vqa_verified_pct": 50.57,
+      "f1_gt_pct": 69.82,
+      "substring_gt_pct": 59.9,
+      "em_gt_pct": 45.99,
+      "anls_gt_pct": 66.08,
+      "gate_active_rate_pct": 0.0,
+      "secondary_region_rate_pct": 25.45,
+      "avg_latency_s": 9.97,
+      "total_time_s": 2189.126,
+      "peak_vram_allocated_gb": 15.13,
+      "delta_f1_pct": -1.05,
+      "delta_em_pct": -1.39,
+      "delta_comp_pct": -1.18
+    },
+    {
+      "key": "A6_no_r2",
+      "label": "Bỏ Vùng phụ R_2",
+      "stage": "Stage 1-2",
+      "samples": 1222,
+      "mean_recall_pct": 79.81,
+      "hit_recall_05_pct": 80.2,
+      "multi_box_hit_pct": 80.28,
+      "f1_verified_pct": 73.57,
+      "substring_verified_pct": 65.55,
+      "composite_pct": 69.56,
+      "em_verified_pct": 52.05,
+      "anls_verified_pct": 68.61,
+      "vqa_verified_pct": 51.88,
+      "f1_gt_pct": 70.57,
+      "substring_gt_pct": 60.97,
+      "em_gt_pct": 47.14,
+      "anls_gt_pct": 66.87,
+      "gate_active_rate_pct": 0.0,
+      "secondary_region_rate_pct": 0.0,
+      "avg_latency_s": 8.961,
+      "total_time_s": 1958.447,
+      "peak_vram_allocated_gb": 14.355,
+      "delta_f1_pct": -0.28,
+      "delta_em_pct": -0.24,
+      "delta_comp_pct": -0.22
+    },
+    {
+      "key": "A2_no_visual_cd",
+      "label": "Bỏ Giải mã Tương phản Mean-RGB",
+      "stage": "Stage 2",
+      "samples": 1222,
+      "mean_recall_pct": 79.81,
+      "hit_recall_05_pct": 80.2,
+      "multi_box_hit_pct": 80.28,
+      "f1_verified_pct": 73.07,
+      "substring_verified_pct": 64.65,
+      "composite_pct": 68.86,
+      "em_verified_pct": 50.65,
+      "anls_verified_pct": 67.11,
+      "vqa_verified_pct": 50.65,
+      "f1_gt_pct": 70.1,
+      "substring_gt_pct": 60.07,
+      "em_gt_pct": 45.91,
+      "anls_gt_pct": 65.41,
+      "gate_active_rate_pct": 0.0,
+      "secondary_region_rate_pct": 17.27,
+      "avg_latency_s": 6.248,
+      "total_time_s": 1376.209,
+      "peak_vram_allocated_gb": 14.474,
+      "delta_f1_pct": -0.78,
+      "delta_em_pct": -1.64,
+      "delta_comp_pct": -0.92
+    },
+    {
+      "key": "A5_fovea_warp",
+      "label": "Thay bằng Biến dạng GazeEarth",
+      "stage": "Stage 2",
+      "samples": 1222,
+      "mean_recall_pct": 79.81,
+      "hit_recall_05_pct": 80.2,
+      "multi_box_hit_pct": 80.28,
+      "f1_verified_pct": 70.68,
+      "substring_verified_pct": 61.46,
+      "composite_pct": 66.07,
+      "em_verified_pct": 48.94,
+      "anls_verified_pct": 66.0,
+      "vqa_verified_pct": 48.77,
+      "f1_gt_pct": 67.72,
+      "substring_gt_pct": 57.2,
+      "em_gt_pct": 44.27,
+      "anls_gt_pct": 64.31,
+      "gate_active_rate_pct": 0.0,
+      "secondary_region_rate_pct": 17.27,
+      "avg_latency_s": 4.317,
+      "total_time_s": 974.416,
+      "peak_vram_allocated_gb": 13.732,
+      "delta_f1_pct": -3.17,
+      "delta_em_pct": -3.35,
+      "delta_comp_pct": -3.71
+    },
+    {
+      "key": "A4_no_joint_multiview",
+      "label": "Bỏ Ghép [Input + Crop]",
+      "stage": "Stage 2",
+      "samples": 1222,
+      "mean_recall_pct": 79.81,
+      "hit_recall_05_pct": 80.2,
+      "multi_box_hit_pct": 80.28,
+      "f1_verified_pct": 67.25,
+      "substring_verified_pct": 56.71,
+      "composite_pct": 61.98,
+      "em_verified_pct": 45.83,
+      "anls_verified_pct": 61.6,
+      "vqa_verified_pct": 45.66,
+      "f1_gt_pct": 64.61,
+      "substring_gt_pct": 52.95,
+      "em_gt_pct": 41.73,
+      "anls_gt_pct": 59.92,
+      "gate_active_rate_pct": 0.0,
+      "secondary_region_rate_pct": 17.27,
+      "avg_latency_s": 5.361,
+      "total_time_s": 1183.154,
+      "peak_vram_allocated_gb": 13.897,
+      "delta_f1_pct": -6.6,
+      "delta_em_pct": -6.46,
+      "delta_comp_pct": -7.8
+    }
+  ],
+  "reference_runs": [
+    {
+      "key": "v14_plus_cf_gate",
+      "label": "v14 + V_cf Gate (opt-in)",
+      "stage": "Reference",
+      "samples": 1222,
+      "mean_recall_pct": 79.81,
+      "hit_recall_05_pct": 80.2,
+      "multi_box_hit_pct": 80.28,
+      "f1_verified_pct": 73.79,
+      "substring_verified_pct": 65.71,
+      "composite_pct": 69.75,
+      "em_verified_pct": 52.29,
+      "anls_verified_pct": 68.67,
+      "vqa_verified_pct": 52.13,
+      "f1_gt_pct": 70.77,
+      "substring_gt_pct": 61.05,
+      "em_gt_pct": 47.3,
+      "anls_gt_pct": 66.92,
+      "gate_active_rate_pct": 85.27,
+      "secondary_region_rate_pct": 17.27,
+      "avg_latency_s": 10.808,
+      "total_time_s": 2508.576,
+      "peak_vram_allocated_gb": 14.783,
+      "delta_f1_pct": -0.06,
+      "delta_em_pct": 0.0,
+      "delta_comp_pct": -0.03
+    },
+    {
+      "key": "v13_full",
+      "label": "FoveaProof v13 (Kiến trúc cũ)",
+      "stage": "Reference",
+      "samples": 1222,
+      "mean_recall_pct": 79.58,
+      "hit_recall_05_pct": 80.03,
+      "multi_box_hit_pct": 80.11,
+      "f1_verified_pct": 73.5,
+      "substring_verified_pct": 64.65,
+      "composite_pct": 69.08,
+      "em_verified_pct": 51.64,
+      "anls_verified_pct": 68.12,
+      "vqa_verified_pct": 51.47,
+      "f1_gt_pct": 70.43,
+      "substring_gt_pct": 59.9,
+      "em_gt_pct": 46.56,
+      "anls_gt_pct": 66.45,
+      "gate_active_rate_pct": 85.02,
+      "secondary_region_rate_pct": 17.35,
+      "avg_latency_s": 10.749,
+      "total_time_s": 2476.932,
+      "peak_vram_allocated_gb": 14.876,
+      "delta_f1_pct": -0.35,
+      "delta_em_pct": -0.65,
+      "delta_comp_pct": -0.7
+    }
+  ],
+  "split_metrics": {
+    "TUNE_60": {
+      "v14": {
+        "samples": 60,
+        "f1_verified_pct": 83.82,
+        "substring_verified_pct": 76.67,
+        "composite_pct": 80.25,
+        "em_verified_pct": 63.33,
+        "anls_verified_pct": 79.32,
+        "vqa_verified_pct": 63.33
+      },
+      "V0_concise": {
+        "samples": 60,
+        "f1_verified_pct": 78.15,
+        "substring_verified_pct": 68.33,
+        "composite_pct": 73.24,
+        "em_verified_pct": 56.67,
+        "anls_verified_pct": 76.54,
+        "vqa_verified_pct": 56.67
+      },
+      "pool_oracle_1b": {
+        "samples": 60,
+        "f1_verified_pct": 90.15,
+        "substring_verified_pct": 83.33,
+        "composite_pct": 86.74,
+        "em_verified_pct": 71.67,
+        "anls_verified_pct": 86.61
+      }
+    },
+    "HOLDOUT_140": {
+      "v14": {
+        "samples": 140,
+        "f1_verified_pct": 73.89,
+        "substring_verified_pct": 61.43,
+        "composite_pct": 67.66,
+        "em_verified_pct": 50.71,
+        "anls_verified_pct": 67.35,
+        "vqa_verified_pct": 50.71
+      },
+      "V0_concise": {
+        "samples": 140,
+        "f1_verified_pct": 71.07,
+        "substring_verified_pct": 59.29,
+        "composite_pct": 65.18,
+        "em_verified_pct": 47.14,
+        "anls_verified_pct": 65.16,
+        "vqa_verified_pct": 47.14
+      },
+      "pool_oracle_1b": {
+        "samples": 140,
+        "f1_verified_pct": 81.89,
+        "substring_verified_pct": 73.57,
+        "composite_pct": 77.73,
+        "em_verified_pct": 63.57,
+        "anls_verified_pct": 78.67
+      }
+    },
+    "DEV_200": {
+      "v14": {
+        "samples": 200,
+        "f1_verified_pct": 76.87,
+        "substring_verified_pct": 66.0,
+        "composite_pct": 71.44,
+        "em_verified_pct": 54.5,
+        "anls_verified_pct": 70.94,
+        "vqa_verified_pct": 54.5
+      },
+      "V0_concise": {
+        "samples": 200,
+        "f1_verified_pct": 73.19,
+        "substring_verified_pct": 62.0,
+        "composite_pct": 67.59,
+        "em_verified_pct": 50.0,
+        "anls_verified_pct": 68.58,
+        "vqa_verified_pct": 50.0
+      },
+      "pool_oracle_1b": {
+        "samples": 200,
+        "f1_verified_pct": 84.37,
+        "substring_verified_pct": 76.5,
+        "composite_pct": 80.44,
+        "em_verified_pct": 66.0,
+        "anls_verified_pct": 81.05
+      }
+    },
+    "UNSEEN_340": {
+      "v14": {
+        "samples": 1026,
+        "f1_verified_pct": 73.17,
+        "substring_verified_pct": 65.2,
+        "composite_pct": 69.19,
+        "em_verified_pct": 51.75,
+        "anls_verified_pct": 67.71,
+        "vqa_verified_pct": 51.56
+      },
+      "V0_concise": {
+        "samples": 1026,
+        "f1_verified_pct": 70.11,
+        "substring_verified_pct": 60.43,
+        "composite_pct": 65.27,
+        "em_verified_pct": 47.37,
+        "anls_verified_pct": 65.45,
+        "vqa_verified_pct": 47.17
+      },
+      "pool_oracle_1b": {
+        "samples": 1026,
+        "f1_verified_pct": 81.3,
+        "substring_verified_pct": 74.85,
+        "composite_pct": 78.07,
+        "em_verified_pct": 60.82,
+        "anls_verified_pct": 76.69
+      }
+    },
+    "FULL_1222_gt": {
+      "v14": {
+        "samples": 1222,
+        "f1_verified_pct": 70.83,
+        "substring_verified_pct": 61.05,
+        "composite_pct": 65.94,
+        "em_verified_pct": 47.3,
+        "anls_verified_pct": 66.99,
+        "vqa_verified_pct": 47.3
+      },
+      "V0_concise": {
+        "samples": 1222,
+        "f1_verified_pct": 67.28,
+        "substring_verified_pct": 56.38,
+        "composite_pct": 61.83,
+        "em_verified_pct": 42.88,
+        "anls_verified_pct": 64.12,
+        "vqa_verified_pct": 42.88
+      },
+      "pool_oracle_1b": {
+        "samples": 1222,
+        "f1_verified_pct": 78.82,
+        "substring_verified_pct": 69.97,
+        "composite_pct": 74.39,
+        "em_verified_pct": 55.56,
+        "anls_verified_pct": 75.73
+      }
+    },
+    "FULL_1222_verified": {
+      "v14": {
+        "samples": 1222,
+        "f1_verified_pct": 73.85,
+        "substring_verified_pct": 65.71,
+        "composite_pct": 69.78,
+        "em_verified_pct": 52.29,
+        "anls_verified_pct": 68.74,
+        "vqa_verified_pct": 52.13
+      },
+      "V0_concise": {
+        "samples": 1222,
+        "f1_verified_pct": 70.17,
+        "substring_verified_pct": 60.64,
+        "composite_pct": 65.41,
+        "em_verified_pct": 47.3,
+        "anls_verified_pct": 65.96,
+        "vqa_verified_pct": 47.14
+      },
+      "pool_oracle_1b": {
+        "samples": 1222,
+        "f1_verified_pct": 81.82,
+        "substring_verified_pct": 74.96,
+        "composite_pct": 78.39,
+        "em_verified_pct": 61.21,
+        "anls_verified_pct": 77.51
+      }
+    }
+  },
+  "offline_diagnostics": {
+    "single_branches": {
+      "V0_concise": {
+        "samples": 1222,
+        "f1_verified_pct": 70.17,
+        "substring_verified_pct": 60.64,
+        "composite_pct": 65.41,
+        "em_verified_pct": 47.3,
+        "anls_verified_pct": 65.96,
+        "vqa_verified_pct": 47.14
+      },
+      "V_crop_concise": {
+        "samples": 1222,
+        "f1_verified_pct": 61.48,
+        "substring_verified_pct": 49.84,
+        "composite_pct": 55.66,
+        "em_verified_pct": 39.36,
+        "anls_verified_pct": 57.25,
+        "vqa_verified_pct": 39.2
+      },
+      "V0_plus_V_crop_concise": {
+        "samples": 1222,
+        "f1_verified_pct": 71.52,
+        "substring_verified_pct": 62.52,
+        "composite_pct": 67.02,
+        "em_verified_pct": 49.02,
+        "anls_verified_pct": 66.61,
+        "vqa_verified_pct": 48.85
+      }
+    },
+    "stage3_reranking": {
+      "wo_Visual_PMI": {
+        "samples": 1222,
+        "f1_verified_pct": 73.44,
+        "substring_verified_pct": 65.63,
+        "composite_pct": 69.53,
+        "em_verified_pct": 51.72,
+        "anls_verified_pct": 68.39,
+        "vqa_verified_pct": 51.55
+      },
+      "wo_vote_w": {
+        "samples": 1222,
+        "f1_verified_pct": 73.3,
+        "substring_verified_pct": 63.75,
+        "composite_pct": 68.53,
+        "em_verified_pct": 51.31,
+        "anls_verified_pct": 67.96,
+        "vqa_verified_pct": 51.15
+      },
+      "wo_dedup_norm_offline": {
+        "samples": 1222,
+        "f1_verified_pct": 73.94,
+        "substring_verified_pct": 65.88,
+        "composite_pct": 69.91,
+        "em_verified_pct": 52.45,
+        "anls_verified_pct": 68.74,
+        "vqa_verified_pct": 52.29
+      },
+      "wo_Hybrid_MBR": {
+        "samples": 1222,
+        "f1_verified_pct": 73.82,
+        "substring_verified_pct": 65.71,
+        "composite_pct": 69.76,
+        "em_verified_pct": 52.21,
+        "anls_verified_pct": 68.59,
+        "vqa_verified_pct": 52.05
+      }
+    }
+  }
+}

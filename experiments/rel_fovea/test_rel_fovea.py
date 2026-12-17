@@ -942,6 +942,7 @@ def test_config_budget_validation_serialization_and_all_7_model_arches():
     assert c.tau_len == 0.15
     assert c.focus_mode == "crop_joint"
     assert c.max_new_tokens == 48
+    assert c.enable_cf_proof is False
 
     with pytest.raises(Exception):
         c.tau_sal = 0.3  # type: ignore[misc]
@@ -1677,8 +1678,12 @@ def test_pipeline_prompts_dedup_i_empty_miss_gate_and_all_3_focus_modes():
                     if c == "Hallucination":
                         row.append(-1.0)  # filtered by I_empty (-1.0 - (-0.5) = -0.5 <= 0)
                     elif self.gate_mode == "miss":
-                        # Under miss (gate=0), V_0 (v_idx==0) protects h_0 ("Phủ Quốc") with score -0.9 vs "Phú Quốc" -1.1
-                        row.append(-0.9 if c == "Phủ Quốc" else -1.1)
+                        # Under miss (gate=0), V_0 (v_idx==0) protects h_0 ("Phủ Quốc") with score -0.9 vs "Phú Quốc" -1.5,
+                        # while focus views (v_idx >= 1) have -1.2 vs -1.1
+                        if v_idx == 0:
+                            row.append(-0.9 if c == "Phủ Quốc" else -1.5)
+                        else:
+                            row.append(-1.2 if c == "Phủ Quốc" else -1.1)
                     else:
                         # Under hit (gate=1), blurry V_0 favors h_0 ("Phủ Quốc"), while focused views (v_idx >= 1)
                         # resolve the diacritic and strongly favor "Phú Quốc" with gated view-prior + tanh CF lift
@@ -1695,10 +1700,10 @@ def test_pipeline_prompts_dedup_i_empty_miss_gate_and_all_3_focus_modes():
         def clear_cache(self):
             pass
 
-    # Gate = 0 (miss): V_0 protects h_0 ("Phủ Quốc"), diacritic variants preserved
+    # Gate = 0 (miss): V_0 protects h_0 ("Phủ Quốc"), diacritic variants preserved (opt-in enable_cf_proof=True)
     res_miss = RelFoveaPipeline(
         adapter=_GatingAdapter("miss"),
-        config=RelFoveaConfig(lambda_cf=2.0, tau_len=0.0),
+        config=RelFoveaConfig(lambda_cf=2.0, tau_len=0.0, enable_cf_proof=True),
     ).run(img, "Đảo nào?")
     assert res_miss.gate_active is False
     assert res_miss.delta_cf_h0 <= 0.0
@@ -1706,16 +1711,22 @@ def test_pipeline_prompts_dedup_i_empty_miss_gate_and_all_3_focus_modes():
     assert "Hallucination" not in res_miss.candidates
     assert res_miss.pred_text == "Phủ Quốc"
     assert res_miss.candidate_scores and all(s > 0.0 for s in res_miss.candidate_scores)
+    vsg_miss = res_miss.diagnostics.get("view_scores_grounded", [])
+    assert len(vsg_miss) == len(res_miss.diagnostics.get("view_names", []))
+    assert all(len(row) == len(res_miss.candidates) for row in vsg_miss)
 
-    # Gate = 1 (hit): counterfactual lift + gated view-prior boosts grounded "Phú Quốc"
+    # Gate = 1 (hit): counterfactual lift + gated view-prior boosts grounded "Phú Quốc" (opt-in enable_cf_proof=True)
     res_hit = RelFoveaPipeline(
         adapter=_GatingAdapter("hit"),
-        config=RelFoveaConfig(lambda_cf=2.0, tau_len=0.0),
+        config=RelFoveaConfig(lambda_cf=2.0, tau_len=0.0, enable_cf_proof=True),
     ).run(img, "Đảo nào?")
     assert res_hit.gate_active is True
     assert res_hit.delta_cf_h0 > 0.0
     assert res_hit.pred_text == "Phú Quốc"
     assert res_hit.candidate_scores and all(s > 0.0 for s in res_hit.candidate_scores)
+    vsg_hit = res_hit.diagnostics.get("view_scores_grounded", [])
+    assert len(vsg_hit) == len(res_hit.diagnostics.get("view_names", []))
+    assert all(len(row) == len(res_hit.candidates) for row in vsg_hit)
 
     # I_empty fallback: when all candidates fail > 0, keep H without crashing
     res_fb = RelFoveaPipeline(
@@ -1723,6 +1734,33 @@ def test_pipeline_prompts_dedup_i_empty_miss_gate_and_all_3_focus_modes():
         config=RelFoveaConfig(),
     ).run(img, "Đảo nào?")
     assert len(res_fb.candidates) >= 2 and res_fb.pred_text != ""
+    vsg_fb = res_fb.diagnostics.get("view_scores_grounded", [])
+    assert len(vsg_fb) == len(res_fb.diagnostics.get("view_names", []))
+    assert all(len(row) == len(res_fb.candidates) for row in vsg_fb)
+
+    # 2b. dedup_norm deduplication before Softmax/MBR (keep max e_j per normalize_answer)
+    class _NormDedupAdapter(_GatingAdapter):
+        def generate_view(self, image, prompt, max_new_tokens=48):
+            self.gen_call += 1
+            return "phú quốc!" if self.gen_call <= 2 else "Phú Quốc"
+
+        def score_candidates_single_view(self, view, prompt, candidates):
+            arr = np.asarray(view)
+            is_empty = bool(arr.std(axis=(0, 1)).max() < 1e-3)
+            return [-8.0 if is_empty else -5.0 for _ in candidates]
+
+        def score_candidates_views(self, views, prompt, candidates):
+            return [[-1.0 if c == "Phú Quốc" else -2.5 for c in candidates] for _ in views]
+
+    res_dd = RelFoveaPipeline(
+        adapter=_NormDedupAdapter("hit"),
+        config=RelFoveaConfig(lambda_cf=0.35, tau_len=0.15, enable_cf_proof=True),
+    ).run(img, "Đảo nào?")
+    assert res_dd.candidates == ["Phú Quốc"]
+    assert res_dd.pred_text == "Phú Quốc"
+    vsg_dd = res_dd.diagnostics.get("view_scores_grounded", [])
+    assert len(vsg_dd) == len(res_dd.diagnostics.get("view_names", []))
+    assert all(len(row) == 1 for row in vsg_dd)
 
     # 3. All 3 focus_mode variants + secondary region R_2
     s_two = torch.zeros((4, 4), dtype=torch.float32)
@@ -1783,6 +1821,76 @@ def test_pipeline_prompts_dedup_i_empty_miss_gate_and_all_3_focus_modes():
         elif fmode == "fovea_crop":
             assert view_names == ["V_0", "V_0+V_fov", "V_0+V_crop", "V_0+V_crop_2"]
             assert sum(1 for s in spy.last_view_shapes if s == "multiview") == 3
+        vsg_m = res_m.diagnostics.get("view_scores_grounded", [])
+        assert len(vsg_m) == len(view_names)
+        assert all(len(row) == len(res_m.candidates) for row in vsg_m)
+
+
+def test_pipeline_v14_default_skips_counterfactual_and_logs_view_scores():
+    cfg_mod = _import_mod("config")
+    loc_mod = _import_mod("localization")
+    pipe_mod = _import_mod("pipeline")
+    cfg = cfg_mod.RelFoveaConfig()
+    assert cfg.enable_cf_proof is False
+
+    img_arr = np.full((400, 400, 3), 120, dtype=np.uint8)
+    img_arr[40:160, 40:160] = [220, 60, 60]
+    img = Image.fromarray(img_arr)
+    s_map = torch.zeros((4, 4), dtype=torch.float32)
+    s_map[1, 1] = 1.0
+    att_res = loc_mod.AttentionResult(
+        saliency_map=s_map, image_size=(400, 400), grid_shape=(4, 4),
+        middle_layers=[4, 6, 8], alpha_vis_mean=0.25, kept_head_ratio=0.8,
+    )
+
+    class _V14SpyAdapter:
+        model_name = "mock"
+        device = "cpu"
+        dtype = torch.float32
+
+        def __init__(self) -> None:
+            self.single_view_calls: List[bool] = []
+            self.gen_call = 0
+
+        def capability_report(self):
+            return {"model_name": "mock", "arch": "mock", "attn_implementation": "sdpa"}
+
+        def supports_multiview(self):
+            return True
+
+        def extract_rel_attention(self, image, question, generic_prompt):
+            return att_res
+
+        def generate_view(self, image, prompt, max_new_tokens=48):
+            self.gen_call += 1
+            return "Phủ Quốc" if self.gen_call <= 2 else "Phú Quốc"
+
+        def score_candidates_single_view(self, view, prompt, candidates):
+            arr = np.asarray(view)
+            is_empty = bool(arr.std(axis=(0, 1)).max() < 1e-3)
+            self.single_view_calls.append(is_empty)
+            if not is_empty:
+                raise AssertionError("v14 default must NOT score any counterfactual blurred ROI image!")
+            return [-8.0 for _ in candidates]
+
+        def score_candidates_views(self, views, prompt, candidates):
+            return [[-2.0 if v_idx == 0 else (-1.2 if c == "Phú Quốc" else -2.2) for c in candidates] for v_idx, _ in enumerate(views)]
+
+        def count_candidate_tokens(self, candidates):
+            return [2 for _ in candidates]
+
+        def clear_cache(self):
+            pass
+
+    spy = _V14SpyAdapter()
+    res = pipe_mod.RelFoveaPipeline(adapter=spy, config=cfg).run(img, "Đảo nào?")
+    assert spy.single_view_calls == [True], f"Expected only i_empty single-view call, got {spy.single_view_calls}"
+    assert res.gate_active is False
+    assert res.delta_cf_h0 == 0.0
+    assert res.pred_text == "Phú Quốc"
+    vsg = res.diagnostics.get("view_scores_grounded", [])
+    assert len(vsg) == len(res.diagnostics.get("view_names", []))
+    assert all(len(row) == len(res.candidates) for row in vsg)
 
 
 @pytest.mark.parametrize(
@@ -1792,6 +1900,7 @@ def test_pipeline_prompts_dedup_i_empty_miss_gate_and_all_3_focus_modes():
         (["--holdout140", "--limit", "5"], 5),
         (["--full"], 1222),
         (["--multi-proc", "2", "--tune60", "--limit", "6"], 6),
+        (["--multi-proc", "2", "--tune60", "--limit", "4", "--enable-cf-proof"], 4),
     ],
 )
 def test_run_benchmark_mock_cli_splits_sharding_and_unseen_340(tmp_path, extra_args, expected_min):
@@ -1827,6 +1936,7 @@ def test_run_benchmark_mock_cli_splits_sharding_and_unseen_340(tmp_path, extra_a
     assert "capability_telemetry" in cfg_used
     assert len(cfg_used.get("tunable_params", {})) == 4
     assert set(cfg_used["tunable_params"].keys()) == {"tau_sal", "p_ctx", "lambda_cf", "tau_len"}
+    assert cfg_used["config"]["enable_cf_proof"] is ("--enable-cf-proof" in extra_args)
 
     if "--full" in extra_args:
         assert "unseen_340_images" in summary, "Full run summary must report unseen_340_images"
